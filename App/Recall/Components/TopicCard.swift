@@ -9,20 +9,21 @@ struct TopicCard: View {
                 .font(.title2)
                 .foregroundStyle(Theme.Colors.accent)
                 .frame(width: 44, height: 44)
-                .background(Theme.Colors.accent.opacity(0.12))
+                .background(Theme.Colors.accent.opacity(0.15))
                 .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.sm))
 
             VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
                 Text(topic.name)
                     .font(.headline)
+                    .foregroundStyle(Theme.Colors.textPrimary)
                 if let progress = topic.progress, progress.totalAnswered > 0 {
                     Text("\(Int(progress.accuracy * 100))% accuracy - \(progress.totalAnswered) answered")
                         .font(Theme.Typography.caption)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.Colors.textSecondary)
                 } else {
                     Text("\(topic.questions.count) questions")
                         .font(Theme.Typography.caption)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.Colors.textSecondary)
                 }
             }
 
@@ -30,10 +31,11 @@ struct TopicCard: View {
 
             Image(systemName: "chevron.right")
                 .font(.caption)
-                .foregroundStyle(.tertiary)
+                .foregroundStyle(Theme.Colors.textSecondary.opacity(0.5))
         }
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+        .cardShadow()
     }
 }

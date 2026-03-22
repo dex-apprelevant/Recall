@@ -10,6 +10,7 @@ struct TopicProgressCard: View {
                     .foregroundStyle(Theme.Colors.accent)
                 Text(topic.name)
                     .font(.headline)
+                    .foregroundStyle(Theme.Colors.textPrimary)
                 Spacer()
             }
 
@@ -32,13 +33,14 @@ struct TopicProgressCard: View {
             } else {
                 Text("Not started yet")
                     .font(Theme.Typography.caption)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.Colors.textSecondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
         }
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+        .cardShadow()
     }
 }
 
@@ -50,10 +52,11 @@ private struct ProgressStat: View {
         HStack {
             Text(label)
                 .font(Theme.Typography.caption)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.Colors.textSecondary)
             Spacer()
             Text(value)
                 .font(.subheadline.weight(.medium))
+                .foregroundStyle(Theme.Colors.textPrimary)
         }
     }
 }

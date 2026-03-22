@@ -19,11 +19,11 @@ struct AnswerButton: View {
 
     private var borderColor: Color {
         guard showFeedback else {
-            return isSelected ? Theme.Colors.accent : .clear
+            return isSelected ? Theme.Colors.accent : Theme.Colors.cardBackground.opacity(0.5)
         }
         if isCorrect { return Theme.Colors.correct }
         if isSelected { return Theme.Colors.incorrect }
-        return .clear
+        return Theme.Colors.cardBackground.opacity(0.5)
     }
 
     var body: some View {
@@ -31,41 +31,59 @@ struct AnswerButton: View {
             HStack(spacing: Theme.Spacing.sm) {
                 Text(letterForIndex(index))
                     .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(showFeedback && isSelected ? .primary : .secondary)
+                    .foregroundStyle(feedbackLetterColor)
                     .frame(width: 28, height: 28)
-                    .background(backgroundColor.opacity(0.5))
+                    .background(feedbackLetterBackground)
                     .clipShape(Circle())
 
                 Text(text)
                     .font(Theme.Typography.answerText)
-                    .foregroundStyle(.primary)
+                    .foregroundStyle(Theme.Colors.textPrimary)
                     .multilineTextAlignment(.leading)
 
-                Spacer()
+                Spacer(minLength: 0)
 
-                if showFeedback {
-                    if isCorrect && isSelected {
-                        Image(systemName: "checkmark.circle.fill")
-                            .foregroundStyle(Theme.Colors.correct)
-                    } else if isSelected && !isCorrect {
-                        Image(systemName: "xmark.circle.fill")
-                            .foregroundStyle(Theme.Colors.incorrect)
-                    } else if isCorrect {
-                        Image(systemName: "checkmark.circle")
-                            .foregroundStyle(Theme.Colors.correct)
-                    }
-                }
+                Image(systemName: feedbackIconName)
+                    .foregroundStyle(feedbackIconColor)
+                    .opacity(showFeedback && (isCorrect || isSelected) ? 1 : 0)
             }
             .padding(Theme.Spacing.md)
             .background(backgroundColor)
             .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
             .overlay(
                 RoundedRectangle(cornerRadius: Theme.Corner.md)
-                    .strokeBorder(borderColor, lineWidth: showFeedback || isSelected ? 2 : 0)
+                    .strokeBorder(borderColor, lineWidth: showFeedback || isSelected ? 2 : 1)
             )
         }
         .buttonStyle(.plain)
         .disabled(showFeedback)
+    }
+
+    private var feedbackLetterColor: Color {
+        if showFeedback && isCorrect { return Theme.Colors.correct }
+        if showFeedback && isSelected { return Theme.Colors.incorrect }
+        if isSelected { return Theme.Colors.accent }
+        return Theme.Colors.textSecondary
+    }
+
+    private var feedbackLetterBackground: Color {
+        if showFeedback && isCorrect { return Theme.Colors.correct.opacity(0.2) }
+        if showFeedback && isSelected { return Theme.Colors.incorrect.opacity(0.2) }
+        if isSelected { return Theme.Colors.accent.opacity(0.2) }
+        return Theme.Colors.cardElevated
+    }
+
+    private var feedbackIconName: String {
+        if isCorrect && isSelected { return "checkmark.circle.fill" }
+        if isSelected && !isCorrect { return "xmark.circle.fill" }
+        if isCorrect { return "checkmark.circle" }
+        return "checkmark.circle"
+    }
+
+    private var feedbackIconColor: Color {
+        if isCorrect { return Theme.Colors.correct }
+        if isSelected { return Theme.Colors.incorrect }
+        return .clear
     }
 
     private func letterForIndex(_ i: Int) -> String {

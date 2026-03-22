@@ -9,11 +9,20 @@ struct ReviewView: View {
         NavigationStack {
             Group {
                 if viewModel.dueQuestions.isEmpty {
-                    ContentUnavailableView(
-                        "All caught up",
-                        systemImage: "checkmark.circle",
-                        description: Text("No questions due for review. Keep studying to build your review queue.")
-                    )
+                    VStack(spacing: Theme.Spacing.md) {
+                        Image(systemName: "checkmark.circle")
+                            .font(.system(size: 48))
+                            .foregroundStyle(Theme.Colors.correct)
+                        Text("All caught up")
+                            .font(.title3.weight(.semibold))
+                            .foregroundStyle(Theme.Colors.textPrimary)
+                        Text("No questions due for review.\nKeep studying to build your review queue.")
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.Colors.textSecondary)
+                            .multilineTextAlignment(.center)
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(Theme.Colors.background)
                 } else {
                     ScrollView {
                         VStack(spacing: Theme.Spacing.md) {
@@ -21,15 +30,17 @@ struct ReviewView: View {
                                 VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
                                     Text("\(viewModel.dueQuestions.count)")
                                         .font(Theme.Typography.statValue)
+                                        .foregroundStyle(Theme.Colors.accent)
                                     Text("questions due")
                                         .font(Theme.Typography.caption)
-                                        .foregroundStyle(.secondary)
+                                        .foregroundStyle(Theme.Colors.textSecondary)
                                 }
                                 Spacer()
                             }
                             .padding(Theme.Spacing.md)
                             .background(Theme.Colors.cardBackground)
                             .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+                            .cardShadow()
 
                             ForEach(viewModel.topicsWithDue, id: \.topic.id) { item in
                                 NavigationLink {
@@ -43,24 +54,25 @@ struct ReviewView: View {
                                         Image(systemName: item.topic.icon)
                                             .foregroundStyle(Theme.Colors.accent)
                                         Text(item.topic.name)
-                                            .foregroundStyle(.primary)
+                                            .foregroundStyle(Theme.Colors.textPrimary)
                                         Spacer()
                                         Text("\(item.count) due")
                                             .font(Theme.Typography.caption)
-                                            .foregroundStyle(.secondary)
+                                            .foregroundStyle(Theme.Colors.textSecondary)
                                         Image(systemName: "chevron.right")
                                             .font(.caption)
-                                            .foregroundStyle(.tertiary)
+                                            .foregroundStyle(Theme.Colors.textSecondary.opacity(0.5))
                                     }
                                     .padding(Theme.Spacing.md)
                                     .background(Theme.Colors.cardBackground)
                                     .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+                                    .cardShadow()
                                 }
                             }
                         }
                         .padding(Theme.Spacing.md)
                     }
-                    .background(Theme.Colors.subtleBackground)
+                    .background(Theme.Colors.background)
                 }
             }
             .navigationTitle("Review")

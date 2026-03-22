@@ -13,7 +13,7 @@ struct ScoreBar: View {
             GeometryReader { geo in
                 ZStack(alignment: .leading) {
                     RoundedRectangle(cornerRadius: 4)
-                        .fill(Theme.Colors.incorrect.opacity(0.2))
+                        .fill(Theme.Colors.cardElevated)
                     RoundedRectangle(cornerRadius: 4)
                         .fill(Theme.Colors.correct)
                         .frame(width: geo.size.width * percentage)
@@ -24,7 +24,7 @@ struct ScoreBar: View {
             HStack {
                 Text("\(correct)/\(total) correct")
                     .font(Theme.Typography.caption)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.Colors.textSecondary)
                 Spacer()
                 Text("\(Int(percentage * 100))%")
                     .font(Theme.Typography.caption.weight(.semibold))

@@ -3,6 +3,7 @@ import SwiftData
 
 struct TopicDetailView: View {
     @Environment(\.modelContext) private var modelContext
+    @Environment(\.dismiss) private var dismiss
     let topic: Topic
 
     var dueForReview: Int {
@@ -12,6 +13,19 @@ struct TopicDetailView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: Theme.Spacing.lg) {
+                // Logo and topic title
+                VStack(spacing: Theme.Spacing.sm) {
+                    Image("Logo")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 64, height: 64)
+
+                    Text(topic.name)
+                        .font(.title2.weight(.bold))
+                        .foregroundStyle(Theme.Colors.textPrimary)
+                        .multilineTextAlignment(.center)
+                }
+
                 // Stats header
                 HStack(spacing: Theme.Spacing.lg) {
                     if let progress = topic.progress, progress.totalAnswered > 0 {
@@ -34,7 +48,7 @@ struct TopicDetailView: View {
                                 .foregroundStyle(Theme.Colors.accent)
                             Text("\(topic.questions.count) questions")
                                 .font(.subheadline)
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(Theme.Colors.textSecondary)
                         }
                         .frame(maxWidth: .infinity)
                     }
@@ -42,6 +56,7 @@ struct TopicDetailView: View {
                 .padding(Theme.Spacing.lg)
                 .background(Theme.Colors.cardBackground)
                 .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.lg))
+                .cardShadow()
 
                 // Quiz modes
                 VStack(spacing: Theme.Spacing.sm) {
@@ -95,9 +110,25 @@ struct TopicDetailView: View {
             }
             .padding(Theme.Spacing.md)
         }
-        .background(Theme.Colors.subtleBackground)
-        .navigationTitle(topic.name)
-        .navigationBarTitleDisplayMode(.large)
+        .background(Theme.Colors.background)
+        .toolbar(.hidden, for: .navigationBar)
+        .safeAreaInset(edge: .top) {
+            HStack {
+                Button {
+                    dismiss()
+                } label: {
+                    Image(systemName: "chevron.left")
+                        .font(.system(size: 18, weight: .semibold))
+                        .foregroundStyle(Theme.Colors.accent)
+                        .frame(width: 40, height: 40)
+                        .background(Theme.Colors.cardBackground)
+                        .clipShape(Circle())
+                }
+                Spacer()
+            }
+            .padding(.horizontal, Theme.Spacing.md)
+            .padding(.top, Theme.Spacing.xs)
+        }
     }
 }
 
@@ -109,10 +140,11 @@ private struct StatRow: View {
         HStack {
             Text(label)
                 .font(Theme.Typography.caption)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.Colors.textSecondary)
             Spacer()
             Text(value)
                 .font(.subheadline.weight(.semibold))
+                .foregroundStyle(Theme.Colors.textPrimary)
         }
     }
 }
@@ -132,20 +164,21 @@ private struct QuizModeRow: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
                     .font(.headline)
-                    .foregroundStyle(.primary)
+                    .foregroundStyle(Theme.Colors.textPrimary)
                 Text(subtitle)
                     .font(Theme.Typography.caption)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.Colors.textSecondary)
             }
 
             Spacer()
 
             Image(systemName: "chevron.right")
                 .font(.caption)
-                .foregroundStyle(.tertiary)
+                .foregroundStyle(Theme.Colors.textSecondary.opacity(0.5))
         }
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+        .cardShadow()
     }
 }

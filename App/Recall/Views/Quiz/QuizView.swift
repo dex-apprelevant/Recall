@@ -26,21 +26,31 @@ struct QuizView: View {
                 }
             } else {
                 ProgressView()
+                    .tint(Theme.Colors.accent)
             }
         }
+        .background(Theme.Colors.background)
         .navigationTitle(navTitle)
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(true)
         .toolbar {
             ToolbarItem(placement: .topBarLeading) {
-                Button("Quit") { dismiss() }
-                    .foregroundStyle(.secondary)
+                Button { dismiss() } label: {
+                    Image(systemName: "xmark")
+                        .font(Theme.Typography.caption.weight(.semibold))
+                }
+                .foregroundStyle(Theme.Colors.textSecondary)
             }
             if let vm = viewModel {
                 ToolbarItem(placement: .topBarTrailing) {
-                    Text("\(vm.correctCount) correct")
-                        .font(Theme.Typography.caption)
-                        .foregroundStyle(Theme.Colors.correct)
+                    HStack(spacing: Theme.Spacing.sm) {
+                        Label("\(vm.correctCount)", systemImage: "checkmark.circle.fill")
+                            .foregroundStyle(Theme.Colors.correct)
+                        Label("\(vm.incorrectCount)", systemImage: "xmark.circle.fill")
+                            .foregroundStyle(Theme.Colors.incorrect)
+                    }
+                    .labelStyle(.titleAndIcon)
+                    .font(Theme.Typography.caption)
                 }
             }
         }

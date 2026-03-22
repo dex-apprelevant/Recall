@@ -16,6 +16,7 @@ final class QuizViewModel {
     var isShowingFeedback: Bool = false
     var isComplete: Bool = false
     var correctCount: Int = 0
+    var incorrectCount: Int = 0
 
     let questions: [Question]
     let topic: Topic
@@ -46,7 +47,7 @@ final class QuizViewModel {
         isShowingFeedback = true
 
         let isCorrect = index == question.correctIndex
-        if isCorrect { correctCount += 1 }
+        if isCorrect { correctCount += 1 } else { incorrectCount += 1 }
 
         let answer = QuizAnswer(questionId: question.id, selectedIndex: index, isCorrect: isCorrect)
         answer.attempt = attempt

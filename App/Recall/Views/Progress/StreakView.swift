@@ -9,16 +9,18 @@ struct StreakView: View {
             VStack(spacing: Theme.Spacing.xs) {
                 Image(systemName: "flame.fill")
                     .font(.title2)
-                    .foregroundStyle(current > 0 ? Theme.Colors.streakGold : .secondary)
+                    .foregroundStyle(current > 0 ? Theme.Colors.streakGold : Theme.Colors.textSecondary)
                 Text("\(current)")
                     .font(Theme.Typography.statValue)
+                    .foregroundStyle(Theme.Colors.textPrimary)
                 Text("Current")
                     .font(Theme.Typography.statLabel)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.Colors.textSecondary)
             }
             .frame(maxWidth: .infinity)
 
             Divider()
+                .background(Theme.Colors.cardElevated)
 
             VStack(spacing: Theme.Spacing.xs) {
                 Image(systemName: "trophy.fill")
@@ -26,14 +28,16 @@ struct StreakView: View {
                     .foregroundStyle(Theme.Colors.streakGold)
                 Text("\(best)")
                     .font(Theme.Typography.statValue)
+                    .foregroundStyle(Theme.Colors.textPrimary)
                 Text("Best")
                     .font(Theme.Typography.statLabel)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.Colors.textSecondary)
             }
             .frame(maxWidth: .infinity)
         }
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+        .cardShadow()
     }
 }

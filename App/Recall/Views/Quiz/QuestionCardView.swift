@@ -11,7 +11,7 @@ struct QuestionCardView: View {
                     GeometryReader { geo in
                         ZStack(alignment: .leading) {
                             RoundedRectangle(cornerRadius: 2)
-                                .fill(Color.secondary.opacity(0.15))
+                                .fill(Theme.Colors.cardElevated)
                             RoundedRectangle(cornerRadius: 2)
                                 .fill(Theme.Colors.accent)
                                 .frame(width: geo.size.width * viewModel.progress)
@@ -23,6 +23,7 @@ struct QuestionCardView: View {
                     // Question text
                     Text(question.text)
                         .font(Theme.Typography.questionText)
+                        .foregroundStyle(Theme.Colors.textPrimary)
                         .frame(maxWidth: .infinity, alignment: .leading)
 
                     // Answer choices
@@ -41,13 +42,17 @@ struct QuestionCardView: View {
 
                     // Explanation
                     if viewModel.isShowingFeedback, let explanation = question.explanation {
-                        Text(explanation)
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                            .padding(Theme.Spacing.md)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(Theme.Colors.cardBackground)
-                            .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
+                        HStack(spacing: Theme.Spacing.sm) {
+                            Image(systemName: "lightbulb.fill")
+                                .foregroundStyle(Theme.Colors.accent)
+                            Text(explanation)
+                                .font(.subheadline)
+                                .foregroundStyle(Theme.Colors.textSecondary)
+                        }
+                        .padding(Theme.Spacing.md)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(Theme.Colors.accent.opacity(0.08))
+                        .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
                     }
 
                     // Next button
@@ -57,16 +62,18 @@ struct QuestionCardView: View {
                         } label: {
                             Text(viewModel.currentIndex + 1 >= viewModel.totalQuestions ? "See Results" : "Next")
                                 .font(.headline)
+                                .foregroundStyle(Theme.Colors.background)
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, Theme.Spacing.md)
+                                .background(Theme.Gradients.accentButton)
+                                .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
                         }
-                        .buttonStyle(.borderedProminent)
-                        .tint(Theme.Colors.accent)
+                        .buttonStyle(.plain)
                     }
                 }
                 .padding(Theme.Spacing.md)
             }
-            .background(Theme.Colors.subtleBackground)
+            .background(Theme.Colors.background)
         }
     }
 }
