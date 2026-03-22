@@ -1,0 +1,426 @@
+{
+  "topic": {
+    "name": "Life in the UK",
+    "icon": "building.columns",
+    "bundleKey": "life-in-the-uk"
+  },
+  "chapters": [
+    {
+      "name": "The Values and Principles of the UK",
+      "questions": [
+        {
+          "text": "Which of the following is a fundamental principle of British life?",
+          "choices": ["Participation in political life is compulsory", "The rule of law applies only to citizens", "Residents should respect and obey the law", "Freedom of speech has no legal limits"],
+          "correctIndex": 2,
+          "explanation": "A fundamental principle of British life is that all residents should respect and obey the law.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the official religion of the UK?",
+          "choices": ["There is no official religion", "Catholicism", "Christianity, with the Church of England as the state church in England", "Presbyterianism"],
+          "correctIndex": 2,
+          "explanation": "The Church of England is the state church in England. The monarch is its head. However, everyone has the right to practise their own religion.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which TWO of the following are British values that new residents are expected to uphold?",
+          "choices": ["Tolerance and fairness", "Allegiance to a political party", "Compulsory community service", "Obedience to religious leaders"],
+          "correctIndex": 0,
+          "explanation": "British values include tolerance, respect for the rule of law, democracy, and fairness.",
+          "difficulty": 1
+        },
+        {
+          "text": "What does it mean that the UK is a parliamentary democracy?",
+          "choices": ["The monarch makes all the laws", "The people elect Members of Parliament to make decisions on their behalf", "Citizens vote directly on every law", "The Prime Minister rules by decree"],
+          "correctIndex": 1,
+          "explanation": "In a parliamentary democracy, the people elect MPs to the House of Commons to represent them and make decisions on their behalf.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the minimum age at which a person can vote in UK general elections?",
+          "choices": ["16", "17", "18", "21"],
+          "correctIndex": 2,
+          "explanation": "You must be 18 or over to vote in general elections and most other elections in the UK.",
+          "difficulty": 1
+        },
+        {
+          "text": "Is it true that in the UK, people are expected to treat others with fairness regardless of their gender?",
+          "choices": ["Yes, equal treatment of men and women is a fundamental value", "No, traditional gender roles are enforced by law", "Only in the workplace", "Only in government"],
+          "correctIndex": 0,
+          "explanation": "Equality between men and women is a core British value. Women have equal rights and opportunities.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is a responsibility of UK residents?",
+          "choices": ["Serving in the armed forces", "Looking after yourself and your family", "Attending a place of worship regularly", "Joining a trade union"],
+          "correctIndex": 1,
+          "explanation": "Residents are expected to look after themselves and their family and to respect and obey the law.",
+          "difficulty": 2
+        },
+        {
+          "text": "What does 'the rule of law' mean in the UK?",
+          "choices": ["The monarch decides what is legal", "Nobody is above the law, including the government", "Laws only apply to British citizens", "The police can change the law"],
+          "correctIndex": 1,
+          "explanation": "The rule of law means that no one is above the law — not even the government or the monarch.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "name": "What is the UK?",
+      "questions": [
+        {
+          "text": "What are the four countries that make up the United Kingdom?",
+          "choices": ["England, Scotland, Wales and Ireland", "England, Scotland, Wales and Northern Ireland", "England, Scotland, Cornwall and Northern Ireland", "England, Wales, Northern Ireland and the Isle of Man"],
+          "correctIndex": 1,
+          "explanation": "The UK is made up of England, Scotland, Wales and Northern Ireland.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the capital city of Wales?",
+          "choices": ["Swansea", "Newport", "Cardiff", "Bangor"],
+          "correctIndex": 2,
+          "explanation": "Cardiff is the capital city of Wales.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the capital city of Scotland?",
+          "choices": ["Glasgow", "Edinburgh", "Aberdeen", "Dundee"],
+          "correctIndex": 1,
+          "explanation": "Edinburgh is the capital city of Scotland.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the capital city of Northern Ireland?",
+          "choices": ["Derry/Londonderry", "Belfast", "Newry", "Lisburn"],
+          "correctIndex": 1,
+          "explanation": "Belfast is the capital city of Northern Ireland.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the official name of the UK's flag?",
+          "choices": ["The Royal Standard", "The Union Jack", "The Cross of St George", "The Tricolour"],
+          "correctIndex": 1,
+          "explanation": "The UK flag is known as the Union Jack (or Union Flag). It combines the crosses of St George, St Andrew, and St Patrick.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which body of water separates the UK from France?",
+          "choices": ["The North Sea", "The Irish Sea", "The English Channel", "The Atlantic Ocean"],
+          "correctIndex": 2,
+          "explanation": "The English Channel separates the south coast of England from northern France.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Crown Dependencies' relationship to the UK?",
+          "choices": ["They are part of the UK", "They are not part of the UK but are linked to it through the Crown", "They are independent countries", "They are part of the European Union"],
+          "correctIndex": 1,
+          "explanation": "The Crown Dependencies (Channel Islands and Isle of Man) are not part of the UK but have a special relationship with it through the Crown.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the longest river in the UK?",
+          "choices": ["The Thames", "The Severn", "The Trent", "The Mersey"],
+          "correctIndex": 1,
+          "explanation": "The River Severn is the longest river in the UK at about 220 miles (354 km).",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "name": "A Long and Illustrious History",
+      "questions": [
+        {
+          "text": "What was the Magna Carta?",
+          "choices": ["A peace treaty with France", "A charter of rights agreed by King John in 1215", "A declaration of independence from Rome", "A trade agreement with Scotland"],
+          "correctIndex": 1,
+          "explanation": "The Magna Carta was signed by King John in 1215. It limited the power of the King and is regarded as the foundation of constitutional government.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who led the English forces to victory at the Battle of Agincourt in 1415?",
+          "choices": ["Henry VII", "Henry V", "Edward III", "Richard III"],
+          "correctIndex": 1,
+          "explanation": "Henry V led the English to a famous victory against the French at the Battle of Agincourt in 1415.",
+          "difficulty": 2
+        },
+        {
+          "text": "Why is Henry VIII famous?",
+          "choices": ["He defeated the Spanish Armada", "He established the Church of England and had six wives", "He signed the Magna Carta", "He was the first King of the United Kingdom"],
+          "correctIndex": 1,
+          "explanation": "Henry VIII is famous for breaking away from the Catholic Church, establishing the Church of England, and having six wives.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who defeated the Spanish Armada in 1588?",
+          "choices": ["King Henry VIII", "Queen Mary I", "Queen Elizabeth I", "King James I"],
+          "correctIndex": 2,
+          "explanation": "The English, under Queen Elizabeth I, defeated the Spanish Armada in 1588.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the English Civil War primarily about?",
+          "choices": ["England vs Scotland", "A dispute over religion with France", "The powers of the King versus Parliament", "English independence from the Roman Empire"],
+          "correctIndex": 2,
+          "explanation": "The English Civil War (1642-1651) was fought between the King (Charles I) and Parliament over who should govern the country.",
+          "difficulty": 2
+        },
+        {
+          "text": "What happened in the Glorious Revolution of 1688?",
+          "choices": ["Oliver Cromwell became Lord Protector", "William of Orange invaded and became King", "The Act of Union was signed", "The Magna Carta was created"],
+          "correctIndex": 1,
+          "explanation": "In the Glorious Revolution of 1688, Protestant William of Orange was invited to invade England and replaced the Catholic King James II.",
+          "difficulty": 2
+        },
+        {
+          "text": "The Bill of Rights of 1689 established which key principle?",
+          "choices": ["Universal suffrage", "The monarch must be Catholic", "The monarch must govern with the consent of Parliament", "The abolition of the House of Lords"],
+          "correctIndex": 2,
+          "explanation": "The Bill of Rights 1689 confirmed that the monarch could not raise taxes or maintain a standing army without Parliament's agreement.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the significance of the Act of Union in 1707?",
+          "choices": ["It united England and Wales", "It united England and Ireland", "It created the Kingdom of Great Britain by uniting England and Scotland", "It united all four nations of the UK"],
+          "correctIndex": 2,
+          "explanation": "The Act of Union 1707 united the kingdoms of England and Scotland, creating the Kingdom of Great Britain.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Industrial Revolution?",
+          "choices": ["A political revolution in the 18th century", "A period of rapid development in industry and technology, beginning in the 18th century", "A military campaign in Europe", "A religious movement in the 19th century"],
+          "correctIndex": 1,
+          "explanation": "The Industrial Revolution was a period of rapid technological and industrial development that began in Britain in the 18th century.",
+          "difficulty": 1
+        },
+        {
+          "text": "What did the Slave Trade Act of 1807 do?",
+          "choices": ["Legalised slavery in the British Empire", "Made it illegal to trade slaves in British ships or from British ports", "Abolished slavery entirely throughout the Empire", "Granted former slaves British citizenship"],
+          "correctIndex": 1,
+          "explanation": "The Slave Trade Act 1807 made it illegal to trade slaves in British ships or from British ports. Slavery itself was abolished throughout the Empire in 1833.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was Queen Victoria?",
+          "choices": ["She ruled during the English Civil War", "She was the longest-reigning monarch before Elizabeth II, reigning from 1837 to 1901", "She defeated the Spanish Armada", "She signed the Magna Carta"],
+          "correctIndex": 1,
+          "explanation": "Queen Victoria reigned from 1837 to 1901. The Victorian era saw the British Empire expand to cover a quarter of the world's surface.",
+          "difficulty": 1
+        },
+        {
+          "text": "When did World War I take place?",
+          "choices": ["1900-1905", "1914-1918", "1935-1940", "1939-1945"],
+          "correctIndex": 1,
+          "explanation": "World War I took place from 1914 to 1918.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happened on D-Day, 6 June 1944?",
+          "choices": ["Germany surrendered", "Allied forces landed in Normandy, France", "The Battle of Britain began", "The United Nations was founded"],
+          "correctIndex": 1,
+          "explanation": "On 6 June 1944 (D-Day), Allied forces landed in Normandy to begin the liberation of France and western Europe from Nazi occupation.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was the British Prime Minister during most of World War II?",
+          "choices": ["Neville Chamberlain", "Clement Attlee", "Winston Churchill", "Anthony Eden"],
+          "correctIndex": 2,
+          "explanation": "Winston Churchill served as Prime Minister from 1940 to 1945, leading Britain through most of World War II.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was William Shakespeare?",
+          "choices": ["A famous 18th-century politician", "A playwright and poet born in Stratford-upon-Avon in 1564", "A Victorian-era inventor", "A medieval king of England"],
+          "correctIndex": 1,
+          "explanation": "William Shakespeare was born in 1564 in Stratford-upon-Avon. He is widely regarded as the greatest writer in the English language.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "name": "A Modern, Thriving Society",
+      "questions": [
+        {
+          "text": "What is the national sport of the UK?",
+          "choices": ["Rugby", "Cricket", "There is no single official national sport, but many sports originated in the UK", "Football"],
+          "correctIndex": 2,
+          "explanation": "The UK has no single official national sport, but many sports, including football, rugby, cricket, and tennis, originated there.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Church of England?",
+          "choices": ["The only legal church in England", "The state church in England, also called the Anglican Church", "A non-denominational church", "A Catholic institution"],
+          "correctIndex": 1,
+          "explanation": "The Church of England (Anglican Church) is the state church in England. The monarch is its Supreme Governor.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happens on Remembrance Day?",
+          "choices": ["People celebrate the Queen's birthday", "People remember those who died fighting for the UK, on 11 November", "People celebrate the end of World War II", "People honour the signing of the Magna Carta"],
+          "correctIndex": 1,
+          "explanation": "Remembrance Day is held on 11 November. People wear poppies and observe a two-minute silence to honour those who died in conflicts.",
+          "difficulty": 1
+        },
+        {
+          "text": "When is St George's Day?",
+          "choices": ["1 March", "17 March", "23 April", "30 November"],
+          "correctIndex": 2,
+          "explanation": "St George's Day is on 23 April. St George is the patron saint of England.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who is the patron saint of Scotland?",
+          "choices": ["St George", "St David", "St Andrew", "St Patrick"],
+          "correctIndex": 2,
+          "explanation": "St Andrew is the patron saint of Scotland. His feast day is 30 November.",
+          "difficulty": 1
+        },
+        {
+          "text": "What event is celebrated on 5 November in the UK?",
+          "choices": ["Halloween", "Remembrance Day", "Guy Fawkes Night (Bonfire Night)", "May Day"],
+          "correctIndex": 2,
+          "explanation": "Guy Fawkes Night is celebrated on 5 November with bonfires and fireworks, commemorating the failed Gunpowder Plot of 1605.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is a famous British invention?",
+          "choices": ["The telephone", "The World Wide Web", "The jet engine", "All of the above"],
+          "correctIndex": 3,
+          "explanation": "The telephone (Alexander Graham Bell), the World Wide Web (Tim Berners-Lee), and the jet engine (Frank Whittle) were all British inventions.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the National Health Service (NHS)?",
+          "choices": ["A private insurance scheme", "A publicly funded healthcare system providing free treatment at the point of use", "A charity that runs hospitals", "A government department that inspects hospitals"],
+          "correctIndex": 1,
+          "explanation": "The NHS was established in 1948 and provides healthcare funded by taxation, free at the point of use for residents.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Proms?",
+          "choices": ["A famous horse race", "An annual series of classical music concerts", "A rowing event on the Thames", "A literary festival"],
+          "correctIndex": 1,
+          "explanation": "The Proms is an eight-week summer season of orchestral classical music concerts, with the Last Night of the Proms being especially famous.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which famous landmark is located in Edinburgh?",
+          "choices": ["The Tower of London", "Edinburgh Castle", "Buckingham Palace", "Stonehenge"],
+          "correctIndex": 1,
+          "explanation": "Edinburgh Castle is a historic fortress that dominates the Edinburgh skyline and is one of Scotland's most visited attractions.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "name": "The UK Government, the Law and Your Role",
+      "questions": [
+        {
+          "text": "What is the role of the monarch in the UK?",
+          "choices": ["The monarch makes all the laws", "The monarch is the head of state and has mainly ceremonial duties", "The monarch leads the government", "The monarch appoints judges directly"],
+          "correctIndex": 1,
+          "explanation": "The UK monarch is the head of state with a largely ceremonial role. The Prime Minister leads the government.",
+          "difficulty": 1
+        },
+        {
+          "text": "What are the two Houses of Parliament?",
+          "choices": ["The House of Commons and the House of Lords", "The House of Commons and the Senate", "The House of Lords and the Supreme Court", "The House of Representatives and the Senate"],
+          "correctIndex": 0,
+          "explanation": "The UK Parliament consists of the House of Commons and the House of Lords.",
+          "difficulty": 1
+        },
+        {
+          "text": "How often are UK general elections held?",
+          "choices": ["Every 3 years", "Every 4 years", "Up to every 5 years", "Every 6 years"],
+          "correctIndex": 2,
+          "explanation": "General elections must be held at least every five years, though they can be called earlier.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the role of the Prime Minister?",
+          "choices": ["Head of state", "Leader of the party in power and head of government", "Speaker of the House of Lords", "Chief Justice"],
+          "correctIndex": 1,
+          "explanation": "The Prime Minister is the leader of the political party in power and is the head of government.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is a constituency?",
+          "choices": ["A government department", "A local area that elects an MP to represent it in Parliament", "A court district", "A region governed by a lord"],
+          "correctIndex": 1,
+          "explanation": "A constituency is a local area. Each constituency elects one Member of Parliament (MP) to represent it in the House of Commons.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the official residence of the Prime Minister?",
+          "choices": ["Buckingham Palace", "The Palace of Westminster", "10 Downing Street", "Windsor Castle"],
+          "correctIndex": 2,
+          "explanation": "10 Downing Street, London, is the official residence and office of the Prime Minister.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is devolution?",
+          "choices": ["The transfer of some powers from central government to governments in Scotland, Wales and Northern Ireland", "The abolition of the monarchy", "The transfer of power from Parliament to the courts", "The process of leaving the European Union"],
+          "correctIndex": 0,
+          "explanation": "Devolution means that some powers have been transferred from the UK Parliament to the Scottish Parliament, Welsh Senedd, and Northern Ireland Assembly.",
+          "difficulty": 2
+        },
+        {
+          "text": "What type of voting system is used in UK general elections?",
+          "choices": ["Proportional representation", "Single transferable vote", "First past the post", "Alternative vote"],
+          "correctIndex": 2,
+          "explanation": "UK general elections use the 'first past the post' system, where the candidate with the most votes in each constituency wins.",
+          "difficulty": 2
+        },
+        {
+          "text": "At what age can you stand for election as an MP?",
+          "choices": ["16", "18", "21", "25"],
+          "correctIndex": 1,
+          "explanation": "You must be at least 18 years old to stand for election as a Member of Parliament.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the role of the Speaker of the House of Commons?",
+          "choices": ["To lead the government", "To represent the UK abroad", "To chair debates and ensure rules are followed in the House of Commons", "To advise the monarch"],
+          "correctIndex": 2,
+          "explanation": "The Speaker chairs debates in the House of Commons, keeps order, and ensures parliamentary rules are followed.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which court is the highest court in the UK?",
+          "choices": ["The High Court", "The Court of Appeal", "The Supreme Court", "The Crown Court"],
+          "correctIndex": 2,
+          "explanation": "The Supreme Court is the highest court in the UK and the final court of appeal.",
+          "difficulty": 1
+        },
+        {
+          "text": "What does the European Convention on Human Rights protect?",
+          "choices": ["Trade agreements between European countries", "Fundamental rights and freedoms such as life, liberty, and fair trial", "Only the rights of European citizens", "Immigration policy"],
+          "correctIndex": 1,
+          "explanation": "The European Convention on Human Rights protects fundamental rights including the right to life, liberty, fair trial, and freedom of expression.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who can serve on a jury in the UK?",
+          "choices": ["Only UK citizens", "Registered voters aged 18 to 70 on the electoral register", "Anyone over the age of 21", "Only people with a legal qualification"],
+          "correctIndex": 1,
+          "explanation": "In England, Wales and Northern Ireland, jury members are chosen at random from the electoral register and must be aged 18 to 75.",
+          "difficulty": 3
+        },
+        {
+          "text": "What is the small claims procedure?",
+          "choices": ["A criminal court for minor offences", "A way to resolve minor civil disputes without needing a lawyer", "A system for claiming government benefits", "A tax appeal process"],
+          "correctIndex": 1,
+          "explanation": "The small claims procedure is used to resolve minor civil disputes, such as faulty goods or services, usually without the need for a solicitor.",
+          "difficulty": 3
+        },
+        {
+          "text": "What must you do to be able to vote in a UK election?",
+          "choices": ["Be a UK citizen", "Be registered on the electoral register", "Have lived in the UK for at least 5 years", "Have a National Insurance number"],
+          "correctIndex": 1,
+          "explanation": "To vote in UK elections, you must be registered on the electoral register. British, Irish, and qualifying Commonwealth citizens can vote.",
+          "difficulty": 1
+        }
+      ]
+    }
+  ]
+}
