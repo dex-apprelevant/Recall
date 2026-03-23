@@ -2,13 +2,31 @@ import Foundation
 
 struct QuizEngine {
     static func questionsForPractice(from questions: [Question], count: Int = 10) -> [Question] {
-        let weighted = questions.sorted { a, b in
-            // Favor questions with lower ease (harder) and fewer repetitions
-            let scoreA = a.easeFactor * Double(max(a.repetitionCount, 1))
-            let scoreB = b.easeFactor * Double(max(b.repetitionCount, 1))
-            return scoreA < scoreB
+        let cap = max(1, questions.count * 2 / 3)
+        let sessionSize = min(count, cap)
+
+        let now = Date()
+        let scored = questions.sorted { a, b in
+            scoreFor(a, now: now) < scoreFor(b, now: now)
         }
-        return Array(weighted.shuffled().prefix(count))
+
+        let candidateCount = max(sessionSize, scored.count * 4 / 5)
+        let candidates = Array(scored.prefix(candidateCount))
+        return Array(candidates.shuffled().prefix(sessionSize))
+    }
+
+    private static func scoreFor(_ q: Question, now: Date) -> Double {
+        let base = q.easeFactor * Double(max(q.repetitionCount, 1))
+
+        let recencyPenalty: Double
+        if let last = q.lastAnsweredAt {
+            let hoursSince = max(0, now.timeIntervalSince(last) / 3600)
+            recencyPenalty = max(0, 10.0 - hoursSince)
+        } else {
+            recencyPenalty = -5.0
+        }
+
+        return base + recencyPenalty
     }
 
     static func questionsForReview(from questions: [Question], limit: Int = 20) -> [Question] {
@@ -26,6 +44,28 @@ struct QuizEngine {
 
     static func questionsForExam(from questions: [Question]) -> [Question] {
         questions.shuffled()
+    }
+
+    struct FrequentlyWrong {
+        let question: Question
+        let wrongCount: Int
+        let totalCount: Int
+        var errorRate: Double { Double(wrongCount) / Double(totalCount) }
+    }
+
+    static func frequentlyWrongQuestions(answers: [QuizAnswer], questions: [Question]) -> [FrequentlyWrong] {
+        let grouped = Dictionary(grouping: answers, by: \.questionId)
+        let questionMap = Dictionary(uniqueKeysWithValues: questions.map { ($0.id, $0) })
+
+        return grouped.compactMap { questionId, attempts in
+            guard attempts.count >= 2,
+                  let question = questionMap[questionId] else { return nil }
+            let wrong = attempts.filter { !$0.isCorrect }.count
+            let rate = Double(wrong) / Double(attempts.count)
+            guard rate >= 0.5 else { return nil }
+            return FrequentlyWrong(question: question, wrongCount: wrong, totalCount: attempts.count)
+        }
+        .sorted { $0.errorRate > $1.errorRate }
     }
 
     static func updateSpacedRepetition(question: Question, wasCorrect: Bool) {

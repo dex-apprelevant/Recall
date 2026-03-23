@@ -63,6 +63,181 @@
           "correctIndex": 1,
           "explanation": "The rule of law means that no one is above the law — not even the government or the monarch.",
           "difficulty": 1
+        },
+        {
+          "text": "Is it true that everyone in the UK has the right to a fair trial?",
+          "choices": ["Yes, this is a fundamental right", "Only UK citizens have this right", "Only if they can afford a lawyer", "Only for serious criminal offences"],
+          "correctIndex": 0,
+          "explanation": "The right to a fair trial is a fundamental principle of British law. Everyone is innocent until proven guilty.",
+          "difficulty": 1
+        },
+        {
+          "text": "What does freedom of speech mean in the UK?",
+          "choices": ["You can say anything without any consequences", "You can express your opinions freely, within the law", "You can only criticise the government in private", "Freedom of speech only applies to the media"],
+          "correctIndex": 1,
+          "explanation": "Freedom of speech is a right in the UK, but it is subject to legal limits such as laws against inciting hatred or violence.",
+          "difficulty": 1
+        },
+        {
+          "text": "Do people in the UK have the right to practise any religion or no religion at all?",
+          "choices": ["Yes, there is freedom of religion and belief", "No, everyone must belong to the Church of England", "Only recognised religions are allowed", "Non-Christian religions are not permitted"],
+          "correctIndex": 0,
+          "explanation": "The UK upholds freedom of religion. People are free to follow any religion or none.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is NOT a fundamental British value?",
+          "choices": ["Democracy", "The rule of law", "Compulsory military service", "Individual liberty"],
+          "correctIndex": 2,
+          "explanation": "Fundamental British values include democracy, the rule of law, individual liberty, and mutual respect and tolerance. Military service is not compulsory.",
+          "difficulty": 1
+        },
+        {
+          "text": "What duty does a UK resident have if called to serve on a jury?",
+          "choices": ["They can always refuse without reason", "They must serve if called, unless excused by the court", "Only lawyers can serve on juries", "Jury service is entirely voluntary"],
+          "correctIndex": 1,
+          "explanation": "Jury service is a civic duty. If summoned, you must attend unless you have a valid reason to be excused.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the principle of 'mutual respect and tolerance' in the UK?",
+          "choices": ["People must agree with all viewpoints", "People should respect the rights of others to have different faiths and beliefs", "Tolerance only applies between similar cultures", "It means avoiding all discussion of religion"],
+          "correctIndex": 1,
+          "explanation": "Mutual respect and tolerance means respecting the rights of others to hold different faiths and beliefs, even if you disagree with them.",
+          "difficulty": 1
+        },
+        {
+          "text": "Is it true that women in the UK have equal rights with men?",
+          "choices": ["Yes, women have equal rights in law", "Women have limited rights compared to men", "Equal rights apply only in the workplace", "Equal rights only apply to British-born women"],
+          "correctIndex": 0,
+          "explanation": "Women in the UK have equal rights with men. Discrimination based on sex is illegal.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the UK's position on discrimination based on age, disability, or sexual orientation?",
+          "choices": ["It is allowed in certain circumstances", "It is illegal under the Equality Act 2010", "It is only illegal in government jobs", "There is no law about it"],
+          "correctIndex": 1,
+          "explanation": "The Equality Act 2010 makes it illegal to discriminate against anyone based on age, disability, gender, race, religion, sexual orientation, and other protected characteristics.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which of the following is a right of UK residents?",
+          "choices": ["The right to carry a weapon", "The right to a free education for children aged 5 to 18", "The right to free university education", "The right to a government job"],
+          "correctIndex": 1,
+          "explanation": "Children in the UK have the right to free education between the ages of 5 and 18.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the responsibility of UK residents regarding the community?",
+          "choices": ["They must attend community meetings", "They are encouraged to participate in community life and contribute to society", "They must volunteer for a minimum number of hours", "They must join a local political party"],
+          "correctIndex": 1,
+          "explanation": "UK residents are encouraged to participate in their local community, volunteer, and contribute positively to society.",
+          "difficulty": 1
+        },
+        {
+          "text": "Are residents of the UK required to respect and obey the law even if they disagree with it?",
+          "choices": ["Yes, everyone must obey the law", "No, you can ignore laws you disagree with", "Only citizens must obey the law", "Only if the law affects you personally"],
+          "correctIndex": 0,
+          "explanation": "All UK residents must respect and obey the law, regardless of whether they personally agree with it. Laws can be changed through democratic processes.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is meant by 'individual liberty' as a British value?",
+          "choices": ["Everyone can do whatever they want", "People have the freedom to live as they choose, within the law", "Liberty is only for British citizens", "Individual liberty means freedom from taxation"],
+          "correctIndex": 1,
+          "explanation": "Individual liberty means the freedom to live as you choose, express your opinions, and make your own decisions, provided you stay within the law.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following best describes the UK's attitude toward different cultures and ethnicities?",
+          "choices": ["The UK promotes a single national culture", "The UK values diversity and expects tolerance of different cultures", "Immigration is discouraged", "Different cultures are only tolerated in major cities"],
+          "correctIndex": 1,
+          "explanation": "The UK is a diverse society that values different cultures, ethnicities, and traditions. Tolerance and mutual respect are fundamental values.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is meant by 'democracy' as a fundamental British value?",
+          "choices": ["The monarch has the final say on all matters", "Every citizen can directly propose and vote on laws", "People can influence decisions through free elections and the right to protest", "Democracy means that the majority can override individual rights"],
+          "correctIndex": 2,
+          "explanation": "Democracy in the UK means that people can influence how the country is governed through voting in elections, standing for office, and peaceful protest.",
+          "difficulty": 2
+        },
+        {
+          "text": "Are employers in the UK allowed to pay women less than men for doing the same job?",
+          "choices": ["Yes, if the employer chooses", "No, equal pay for equal work is required by law", "Only in small businesses", "Only if the woman works part-time"],
+          "correctIndex": 1,
+          "explanation": "The Equality Act 2010 requires equal pay for equal work regardless of gender.",
+          "difficulty": 1
+        },
+        {
+          "text": "What right do UK residents have regarding political activity?",
+          "choices": ["They must support the ruling party", "They have the right to join a political party and campaign for causes they believe in", "Political activity is restricted to citizens only", "They may only vote but not campaign"],
+          "correctIndex": 1,
+          "explanation": "UK residents have the right to join political parties, campaign for causes, and participate in political life.",
+          "difficulty": 2
+        },
+        {
+          "text": "Is forced marriage legal in the UK?",
+          "choices": ["Yes, if the families agree", "No, forced marriage is a criminal offence", "It depends on the cultural tradition", "It is only illegal for people under 18"],
+          "correctIndex": 1,
+          "explanation": "Forced marriage is illegal in the UK. It is a criminal offence. Marriage must be entered into freely by both parties.",
+          "difficulty": 1
+        },
+        {
+          "text": "What should you do if you are a victim of domestic violence in the UK?",
+          "choices": ["Accept it as a private family matter", "Report it to the police — domestic violence is a crime", "Only report it if there are witnesses", "Wait until it happens repeatedly before reporting"],
+          "correctIndex": 1,
+          "explanation": "Domestic violence is a serious crime in the UK. Victims should contact the police or seek help from support organisations.",
+          "difficulty": 1
+        },
+        {
+          "text": "Is Female Genital Mutilation (FGM) legal in the UK?",
+          "choices": ["Yes, if it is a cultural tradition", "No, FGM is a serious criminal offence", "It is legal with parental consent", "It is only illegal for children under 16"],
+          "correctIndex": 1,
+          "explanation": "FGM is a serious criminal offence in the UK. It is also illegal to take a girl abroad for FGM.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is true about the rights of children in the UK?",
+          "choices": ["Children can leave school at any age if their parents agree", "Children have the right to be protected from harm and to receive an education", "Children do not have legal rights until they are 16", "Only British-born children are protected by law"],
+          "correctIndex": 1,
+          "explanation": "All children in the UK have the right to be protected from harm, neglect, and abuse, and to receive a full-time education.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Equality Act 2010?",
+          "choices": ["A law that applies only to government employees", "A law that protects people from discrimination in the workplace and wider society", "A law about international equality between nations", "A law about equal distribution of wealth"],
+          "correctIndex": 1,
+          "explanation": "The Equality Act 2010 legally protects people from discrimination based on protected characteristics including age, disability, race, religion, sex, and sexual orientation.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the role of the police in the UK?",
+          "choices": ["To enforce the will of the government", "To protect the public, prevent crime, and maintain public order", "To collect taxes", "To monitor political activity"],
+          "correctIndex": 1,
+          "explanation": "The police exist to protect the public, prevent and detect crime, and maintain public order. They are answerable to the law.",
+          "difficulty": 1
+        },
+        {
+          "text": "Can UK residents criticise the government?",
+          "choices": ["No, it is illegal to criticise the government", "Yes, freedom of expression includes the right to criticise the government", "Only in private conversations", "Only through official channels"],
+          "correctIndex": 1,
+          "explanation": "Freedom of expression in the UK includes the right to criticise the government, provided it is within the law.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happens if someone is accused of a crime in the UK?",
+          "choices": ["They are assumed guilty until they prove their innocence", "They are presumed innocent until proven guilty", "They must prove they are innocent in court", "The police decide if they are guilty"],
+          "correctIndex": 1,
+          "explanation": "In the UK, everyone is presumed innocent until proven guilty. The prosecution must prove guilt beyond reasonable doubt.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is an example of participating in community life?",
+          "choices": ["Keeping to yourself and avoiding neighbours", "Volunteering with a local charity or community group", "Only socialising with people from your own background", "Complaining to the council about everything"],
+          "correctIndex": 1,
+          "explanation": "Volunteering, helping neighbours, and participating in local organisations are ways of contributing positively to community life.",
+          "difficulty": 1
         }
       ]
     },
@@ -124,6 +299,251 @@
           "correctIndex": 1,
           "explanation": "The River Severn is the longest river in the UK at about 220 miles (354 km).",
           "difficulty": 2
+        },
+        {
+          "text": "What is the highest mountain in the UK?",
+          "choices": ["Snowdon", "Scafell Pike", "Ben Nevis", "Helvellyn"],
+          "correctIndex": 2,
+          "explanation": "Ben Nevis in Scotland is the highest mountain in the UK at 1,345 metres (4,413 feet).",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the approximate population of the UK?",
+          "choices": ["About 30 million", "About 50 million", "About 67 million", "About 80 million"],
+          "correctIndex": 2,
+          "explanation": "The UK has a population of approximately 67 million people.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which country in the UK has the largest population?",
+          "choices": ["Scotland", "Wales", "Northern Ireland", "England"],
+          "correctIndex": 3,
+          "explanation": "England has by far the largest population of the four UK countries, with about 56 million people — around 84% of the total UK population.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which national park is located in the north-west of England?",
+          "choices": ["The Peak District", "Dartmoor", "The Lake District", "The Yorkshire Dales"],
+          "correctIndex": 2,
+          "explanation": "The Lake District, in north-west England, is famous for its lakes, mountains, and its association with the poet William Wordsworth.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is Snowdonia?",
+          "choices": ["A city in Scotland", "A mountain range and national park in Wales", "A river in Northern Ireland", "A county in England"],
+          "correctIndex": 1,
+          "explanation": "Snowdonia (Eryri) is a national park in north Wales, home to Snowdon (Yr Wyddfa), the highest mountain in Wales.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Giant's Causeway?",
+          "choices": ["A medieval road in Scotland", "A natural rock formation of basalt columns in Northern Ireland", "A bridge in Wales", "A Roman ruin in England"],
+          "correctIndex": 1,
+          "explanation": "The Giant's Causeway is a UNESCO World Heritage Site on the coast of Northern Ireland, famous for its thousands of interlocking basalt columns.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is Loch Lomond?",
+          "choices": ["The deepest lake in Wales", "The largest freshwater lake in mainland Britain, in Scotland", "A river in Northern Ireland", "A mountain in England"],
+          "correctIndex": 1,
+          "explanation": "Loch Lomond in Scotland is the largest freshwater lake by surface area in mainland Britain.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which sea lies between England and Ireland?",
+          "choices": ["The North Sea", "The Irish Sea", "The English Channel", "The Celtic Sea"],
+          "correctIndex": 1,
+          "explanation": "The Irish Sea lies between England/Wales and Ireland.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the capital city of England?",
+          "choices": ["Manchester", "Birmingham", "London", "Liverpool"],
+          "correctIndex": 2,
+          "explanation": "London is the capital city of England and of the United Kingdom.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the full official name of the UK?",
+          "choices": ["The Kingdom of Great Britain", "The United Kingdom of Great Britain and Northern Ireland", "The British Empire", "The Commonwealth of Great Britain"],
+          "correctIndex": 1,
+          "explanation": "The full official name is the United Kingdom of Great Britain and Northern Ireland.",
+          "difficulty": 1
+        },
+        {
+          "text": "What does 'Great Britain' refer to?",
+          "choices": ["England, Scotland, Wales and Northern Ireland", "England and Wales only", "England, Scotland and Wales", "The entire British Isles"],
+          "correctIndex": 2,
+          "explanation": "Great Britain refers to the island containing England, Scotland, and Wales. It does not include Northern Ireland.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which three crosses are combined in the Union Jack?",
+          "choices": ["St George, St Andrew, and St David", "St George, St Andrew, and St Patrick", "St George, St Patrick, and St David", "St Andrew, St Patrick, and St David"],
+          "correctIndex": 1,
+          "explanation": "The Union Jack combines the crosses of St George (England), St Andrew (Scotland), and St Patrick (Ireland).",
+          "difficulty": 2
+        },
+        {
+          "text": "Why is the cross of St David not included in the Union Jack?",
+          "choices": ["Wales was already united with England when the flag was created", "St David is not a real saint", "Wales refused to be included", "The Welsh flag was too complex to incorporate"],
+          "correctIndex": 0,
+          "explanation": "Wales had already been united with England by the time the first Union Flag was created in 1606, so the Welsh flag is not represented.",
+          "difficulty": 3
+        },
+        {
+          "text": "Which is the highest mountain in Wales?",
+          "choices": ["Pen y Fan", "Cadair Idris", "Snowdon (Yr Wyddfa)", "Crib Goch"],
+          "correctIndex": 2,
+          "explanation": "Snowdon (Yr Wyddfa) is the highest mountain in Wales at 1,085 metres (3,560 feet).",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is a Crown Dependency?",
+          "choices": ["Gibraltar", "The Isle of Man", "The Falkland Islands", "Bermuda"],
+          "correctIndex": 1,
+          "explanation": "The Isle of Man is a Crown Dependency, along with Jersey and Guernsey (the Channel Islands). They are self-governing but linked to the UK through the Crown.",
+          "difficulty": 2
+        },
+        {
+          "text": "What are British Overseas Territories?",
+          "choices": ["Countries that are part of the UK", "Territories linked to the UK but not part of it, each with its own government", "Former colonies with no ties to the UK", "Countries in the Commonwealth"],
+          "correctIndex": 1,
+          "explanation": "British Overseas Territories are places like the Falkland Islands, Gibraltar, and Bermuda that are linked to the UK but are not part of it.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the currency of the UK?",
+          "choices": ["The Euro", "The Pound Sterling", "The Dollar", "The Crown"],
+          "correctIndex": 1,
+          "explanation": "The currency of the UK is the Pound Sterling (£).",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the highest mountain in England?",
+          "choices": ["Helvellyn", "Skiddaw", "Scafell Pike", "Cross Fell"],
+          "correctIndex": 2,
+          "explanation": "Scafell Pike in the Lake District is the highest mountain in England at 978 metres (3,209 feet).",
+          "difficulty": 2
+        },
+        {
+          "text": "Which river flows through London?",
+          "choices": ["The Severn", "The Mersey", "The Thames", "The Trent"],
+          "correctIndex": 2,
+          "explanation": "The River Thames flows through London. It is the longest river in England.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the climate of the UK generally like?",
+          "choices": ["Hot and dry", "Temperate with mild winters and warm summers", "Tropical with heavy rainfall", "Very cold with harsh winters"],
+          "correctIndex": 1,
+          "explanation": "The UK has a temperate maritime climate with mild winters, warm summers, and rainfall throughout the year.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which UK city is known as the home of The Beatles?",
+          "choices": ["Manchester", "London", "Liverpool", "Birmingham"],
+          "correctIndex": 2,
+          "explanation": "Liverpool is the home city of The Beatles, one of the most famous bands in music history.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following is NOT part of the United Kingdom?",
+          "choices": ["Scotland", "Wales", "The Republic of Ireland", "Northern Ireland"],
+          "correctIndex": 2,
+          "explanation": "The Republic of Ireland is an independent country and is not part of the United Kingdom. Northern Ireland is part of the UK.",
+          "difficulty": 1
+        },
+        {
+          "text": "Where is the Highlands region located?",
+          "choices": ["Northern England", "Wales", "Scotland", "Northern Ireland"],
+          "correctIndex": 2,
+          "explanation": "The Highlands is a mountainous region in northern Scotland, known for its dramatic landscapes.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the main language spoken in the UK?",
+          "choices": ["French", "English", "Gaelic", "Welsh"],
+          "correctIndex": 1,
+          "explanation": "English is the main language spoken throughout the UK, though Welsh, Gaelic, and Scots are also spoken in parts of Wales, Scotland, and Northern Ireland.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which of the following languages is spoken in Wales?",
+          "choices": ["Gaelic", "Scots", "Welsh", "Cornish"],
+          "correctIndex": 2,
+          "explanation": "Welsh is spoken in Wales and has equal legal status with English. Road signs and official documents are often bilingual.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the North Sea's location relative to the UK?",
+          "choices": ["To the west", "To the south", "To the east", "To the north only"],
+          "correctIndex": 2,
+          "explanation": "The North Sea lies to the east of the UK, between Britain and continental Europe (Scandinavia, Germany, Netherlands).",
+          "difficulty": 1
+        },
+        {
+          "text": "What time zone does the UK use?",
+          "choices": ["Central European Time", "Greenwich Mean Time (GMT) / British Summer Time (BST)", "Eastern Standard Time", "Atlantic Time"],
+          "correctIndex": 1,
+          "explanation": "The UK uses Greenwich Mean Time (GMT) in winter and British Summer Time (BST, GMT+1) in summer.",
+          "difficulty": 1
+        },
+        {
+          "text": "Where is the Peak District located?",
+          "choices": ["Scotland", "Central England", "Wales", "Northern Ireland"],
+          "correctIndex": 1,
+          "explanation": "The Peak District is a national park in central England, mainly in Derbyshire, and was the first national park established in the UK in 1951.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which of the following is a major city in Scotland?",
+          "choices": ["Cardiff", "Belfast", "Glasgow", "Bristol"],
+          "correctIndex": 2,
+          "explanation": "Glasgow is the largest city in Scotland by population. Edinburgh is the capital.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the population of Scotland approximately?",
+          "choices": ["About 2 million", "About 3.5 million", "About 5.5 million", "About 8 million"],
+          "correctIndex": 2,
+          "explanation": "Scotland has a population of approximately 5.5 million people.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the population of Wales approximately?",
+          "choices": ["About 1.5 million", "About 3 million", "About 5 million", "About 7 million"],
+          "correctIndex": 1,
+          "explanation": "Wales has a population of approximately 3 million people.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the population of Northern Ireland approximately?",
+          "choices": ["About 1 million", "About 1.9 million", "About 3 million", "About 5 million"],
+          "correctIndex": 1,
+          "explanation": "Northern Ireland has a population of approximately 1.9 million people.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which of the following is a UNESCO World Heritage Site in the UK?",
+          "choices": ["The Shard", "Stonehenge", "The O2 Arena", "Wembley Stadium"],
+          "correctIndex": 1,
+          "explanation": "Stonehenge in Wiltshire is a UNESCO World Heritage Site. It is a prehistoric monument dating back thousands of years.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which country in the UK is known for its lochs?",
+          "choices": ["England", "Wales", "Northern Ireland", "Scotland"],
+          "correctIndex": 3,
+          "explanation": "Scotland is famous for its lochs (lakes), including Loch Lomond, Loch Ness, and Loch Katrine.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is Loch Ness famous for?",
+          "choices": ["Being the deepest loch in Scotland and its legendary monster", "Being the largest loch by surface area", "Its connection to William Wallace", "Its Roman ruins"],
+          "correctIndex": 0,
+          "explanation": "Loch Ness is famous for being very deep and for the legend of the Loch Ness Monster ('Nessie').",
+          "difficulty": 1
         }
       ]
     },
@@ -234,6 +654,447 @@
           "correctIndex": 1,
           "explanation": "William Shakespeare was born in 1564 in Stratford-upon-Avon. He is widely regarded as the greatest writer in the English language.",
           "difficulty": 1
+        },
+        {
+          "text": "What happened at the Battle of Hastings in 1066?",
+          "choices": ["The Vikings conquered England", "William the Conqueror defeated King Harold and became King of England", "The Romans invaded Britain", "The Scots defeated the English"],
+          "correctIndex": 1,
+          "explanation": "In 1066, William, Duke of Normandy, defeated King Harold II at the Battle of Hastings and became King of England.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who built Hadrian's Wall and why?",
+          "choices": ["The Normans, to defend against the Welsh", "The Romans, to mark the northern boundary of their territory in Britain", "The Anglo-Saxons, to keep out the Vikings", "The Scots, to defend against English invasion"],
+          "correctIndex": 1,
+          "explanation": "Hadrian's Wall was built by the Romans around AD 122 on the orders of Emperor Hadrian to mark the northern frontier of the Roman Empire in Britain.",
+          "difficulty": 1
+        },
+        {
+          "text": "When did the Romans first invade Britain?",
+          "choices": ["55 BC", "AD 43", "AD 122", "AD 410"],
+          "correctIndex": 0,
+          "explanation": "Julius Caesar first invaded Britain in 55 BC, though a full Roman conquest did not begin until AD 43 under Emperor Claudius.",
+          "difficulty": 2
+        },
+        {
+          "text": "When did the Romans leave Britain?",
+          "choices": ["AD 122", "AD 300", "AD 410", "AD 500"],
+          "correctIndex": 2,
+          "explanation": "The Romans left Britain around AD 410 as the Roman Empire was in decline and troops were needed elsewhere.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who were the Anglo-Saxons?",
+          "choices": ["A Celtic tribe from Wales", "Tribes from northern Europe who settled in Britain after the Romans left", "Roman soldiers who stayed behind", "French nobles who invaded in 1066"],
+          "correctIndex": 1,
+          "explanation": "The Anglo-Saxons were Germanic tribes from what is now Germany, Denmark, and the Netherlands who settled in Britain from around AD 450.",
+          "difficulty": 1
+        },
+        {
+          "text": "What were the Viking invasions?",
+          "choices": ["Raids and settlements by people from Denmark, Norway, and Sweden from the 8th century", "A Roman military campaign", "French attacks during the Hundred Years' War", "Celtic uprisings against the Anglo-Saxons"],
+          "correctIndex": 0,
+          "explanation": "The Vikings came from Denmark, Norway, and Sweden. They raided and then settled in parts of Britain from the late 8th century.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Alfred the Great?",
+          "choices": ["A Viking king who conquered England", "An Anglo-Saxon king who united the English kingdoms against the Vikings", "A Norman duke", "A Roman emperor"],
+          "correctIndex": 1,
+          "explanation": "Alfred the Great was King of Wessex (871-899). He is famous for resisting the Vikings and is considered one of the founders of the English nation.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Domesday Book?",
+          "choices": ["A record of all the property and land in England, commissioned by William the Conqueror in 1086", "A religious text written by monks", "A list of laws created by Henry II", "A record of criminals in medieval England"],
+          "correctIndex": 0,
+          "explanation": "The Domesday Book was a detailed survey of land and property in England, commissioned by William the Conqueror in 1086.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Hundred Years' War?",
+          "choices": ["A war between England and Scotland lasting 100 years", "A series of wars between England and France from 1337 to 1453", "A civil war in England", "A war between Britain and Spain"],
+          "correctIndex": 1,
+          "explanation": "The Hundred Years' War was a series of conflicts between England and France from 1337 to 1453 over the French throne.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Black Death?",
+          "choices": ["A battle in the Hundred Years' War", "A plague that killed about a third of the population of England in 1348", "A famine caused by the Industrial Revolution", "A volcanic eruption in Iceland"],
+          "correctIndex": 1,
+          "explanation": "The Black Death (bubonic plague) reached England in 1348 and killed approximately one-third of the population.",
+          "difficulty": 1
+        },
+        {
+          "text": "What were the Wars of the Roses?",
+          "choices": ["Wars between England and France", "Civil wars between the Houses of Lancaster and York in the 15th century", "Wars between England and Scotland", "Religious wars during the Reformation"],
+          "correctIndex": 1,
+          "explanation": "The Wars of the Roses (1455-1485) were civil wars fought between the House of Lancaster (red rose) and the House of York (white rose) for the English throne.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who won the Battle of Bosworth Field in 1485?",
+          "choices": ["Richard III", "Henry Tudor (Henry VII)", "Edward IV", "Henry V"],
+          "correctIndex": 1,
+          "explanation": "Henry Tudor defeated Richard III at the Battle of Bosworth Field in 1485, becoming King Henry VII and founding the Tudor dynasty.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Reformation?",
+          "choices": ["A political reform of Parliament", "A movement that challenged the authority of the Catholic Church in the 16th century", "An economic reform during the Industrial Revolution", "A military reform of the British Army"],
+          "correctIndex": 1,
+          "explanation": "The Reformation was a religious movement in the 16th century that led to the establishment of Protestant churches, including the Church of England.",
+          "difficulty": 2
+        },
+        {
+          "text": "Why did Henry VIII break with the Catholic Church?",
+          "choices": ["He disagreed with Catholic theology", "The Pope refused to grant him a divorce from Catherine of Aragon", "He wanted to become Pope himself", "Parliament forced him to"],
+          "correctIndex": 1,
+          "explanation": "Henry VIII broke with Rome primarily because the Pope refused to annul his marriage to Catherine of Aragon so he could marry Anne Boleyn.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Oliver Cromwell?",
+          "choices": ["A medieval king of England", "The leader of the Parliamentary forces during the English Civil War who became Lord Protector", "The first Prime Minister of the UK", "A famous playwright"],
+          "correctIndex": 1,
+          "explanation": "Oliver Cromwell led the Parliamentary forces to victory in the English Civil War and ruled as Lord Protector from 1653 until his death in 1658.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happened to King Charles I?",
+          "choices": ["He fled to France and never returned", "He was tried and executed in 1649", "He won the Civil War and ruled until his death", "He abdicated the throne"],
+          "correctIndex": 1,
+          "explanation": "King Charles I was defeated in the English Civil War, tried for treason, and executed in January 1649.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Restoration?",
+          "choices": ["The rebuilding of London after the Great Fire", "The return of the monarchy in 1660 when Charles II became King", "The restoration of Catholic worship", "The rebuilding of Parliament"],
+          "correctIndex": 1,
+          "explanation": "The Restoration refers to the return of the monarchy in 1660 when Charles II was invited back from exile to be King.",
+          "difficulty": 2
+        },
+        {
+          "text": "When was the Great Fire of London?",
+          "choices": ["1066", "1588", "1666", "1707"],
+          "correctIndex": 2,
+          "explanation": "The Great Fire of London took place in 1666. It destroyed much of the city but led to its rebuilding in stone and brick.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the significance of the year 1066 in British history?",
+          "choices": ["The signing of the Magna Carta", "The Norman Conquest — William of Normandy became King of England", "The start of the English Civil War", "The union of England and Scotland"],
+          "correctIndex": 1,
+          "explanation": "1066 is one of the most famous dates in British history. It marks the Norman Conquest when William of Normandy defeated Harold II at the Battle of Hastings.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Isaac Newton?",
+          "choices": ["A famous painter of the 18th century", "A scientist who discovered the laws of gravity and motion", "A poet from the Romantic era", "A medieval monk"],
+          "correctIndex": 1,
+          "explanation": "Sir Isaac Newton (1643-1727) was one of the greatest scientists in history, known for his work on gravity, motion, and optics.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who wrote 'Pride and Prejudice'?",
+          "choices": ["Charlotte Brontë", "Jane Austen", "Charles Dickens", "George Eliot"],
+          "correctIndex": 1,
+          "explanation": "Jane Austen (1775-1817) wrote Pride and Prejudice. She is one of the most widely read British authors.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Charles Dickens?",
+          "choices": ["A Victorian-era novelist known for works like Oliver Twist and A Christmas Carol", "A medieval poet", "A 20th-century playwright", "A Romantic-era painter"],
+          "correctIndex": 0,
+          "explanation": "Charles Dickens (1812-1870) was a famous Victorian novelist. His works include Oliver Twist, Great Expectations, and A Christmas Carol.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Florence Nightingale?",
+          "choices": ["A famous Victorian actress", "A nurse who improved hospital conditions during the Crimean War", "A suffragette leader", "Queen Victoria's daughter"],
+          "correctIndex": 1,
+          "explanation": "Florence Nightingale (1820-1910) is famous for nursing soldiers during the Crimean War and is considered the founder of modern nursing.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the Crimean War?",
+          "choices": ["A war between England and France", "A war fought by Britain, France, and Turkey against Russia in the 1850s", "A civil war in Scotland", "A war between Britain and its American colonies"],
+          "correctIndex": 1,
+          "explanation": "The Crimean War (1853-1856) was fought by Britain, France, and Turkey against Russia in the Crimean Peninsula.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was Isambard Kingdom Brunel?",
+          "choices": ["A famous politician", "An engineer who built bridges, tunnels, and ships during the Industrial Revolution", "A Victorian-era poet", "A military general"],
+          "correctIndex": 1,
+          "explanation": "Isambard Kingdom Brunel (1806-1859) was one of the greatest engineers in history, known for building the Great Western Railway, bridges, and steamships.",
+          "difficulty": 2
+        },
+        {
+          "text": "What did Charles Darwin propose?",
+          "choices": ["The theory of relativity", "The theory of evolution by natural selection", "The laws of gravity", "The germ theory of disease"],
+          "correctIndex": 1,
+          "explanation": "Charles Darwin (1809-1882) proposed the theory of evolution by natural selection in his book On the Origin of Species (1859).",
+          "difficulty": 1
+        },
+        {
+          "text": "When were women given the right to vote on equal terms with men in the UK?",
+          "choices": ["1918", "1921", "1928", "1945"],
+          "correctIndex": 2,
+          "explanation": "Women over 21 were given equal voting rights with men in 1928. In 1918, only women over 30 who met certain property qualifications could vote.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Suffragette movement?",
+          "choices": ["A movement for workers' rights", "A campaign for women's right to vote", "A campaign for Irish independence", "A movement for religious freedom"],
+          "correctIndex": 1,
+          "explanation": "The Suffragettes were women who campaigned for the right to vote. Key figures included Emmeline Pankhurst.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Emmeline Pankhurst?",
+          "choices": ["The first female Prime Minister", "A leader of the women's suffrage movement", "A famous Victorian novelist", "A nurse during World War I"],
+          "correctIndex": 1,
+          "explanation": "Emmeline Pankhurst (1858-1928) was a leading figure in the British suffragette movement, campaigning for women's right to vote.",
+          "difficulty": 2
+        },
+        {
+          "text": "When did World War II take place?",
+          "choices": ["1914-1918", "1935-1940", "1939-1945", "1940-1948"],
+          "correctIndex": 2,
+          "explanation": "World War II took place from 1939 to 1945.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the Battle of Britain?",
+          "choices": ["A naval battle in the English Channel", "An air battle between the RAF and the German Luftwaffe in 1940", "A land battle in France", "A battle during the English Civil War"],
+          "correctIndex": 1,
+          "explanation": "The Battle of Britain (1940) was an air campaign fought over the UK. The RAF successfully defended Britain against the German Luftwaffe.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Blitz?",
+          "choices": ["A type of military tank", "The German bombing campaign against British cities during World War II", "A British military operation in France", "A code name for D-Day"],
+          "correctIndex": 1,
+          "explanation": "The Blitz was the sustained German bombing campaign against British cities, particularly London, from 1940 to 1941.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happened in 1945 after World War II ended?",
+          "choices": ["Winston Churchill remained Prime Minister", "Clement Attlee's Labour government was elected and created the welfare state", "The UK joined the European Union", "Britain lost all its overseas territories"],
+          "correctIndex": 1,
+          "explanation": "In 1945, Clement Attlee's Labour government was elected. It established the NHS, the welfare state, and nationalised key industries.",
+          "difficulty": 2
+        },
+        {
+          "text": "When was the NHS established?",
+          "choices": ["1918", "1945", "1948", "1952"],
+          "correctIndex": 2,
+          "explanation": "The National Health Service (NHS) was established in 1948 under Clement Attlee's government, providing free healthcare at the point of use.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happened during the partition of Ireland in 1921?",
+          "choices": ["All of Ireland became independent", "Ireland was divided into the Republic of Ireland and Northern Ireland", "Ireland joined the UK", "Ireland was divided into four provinces"],
+          "correctIndex": 1,
+          "explanation": "In 1921, Ireland was divided. The south became the Irish Free State (later the Republic of Ireland), while Northern Ireland remained part of the UK.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the significance of the Boer War?",
+          "choices": ["It was fought between Britain and France", "It was fought between Britain and Dutch settlers in South Africa (1899-1902)", "It was a war between England and Scotland", "It led to the unification of Germany"],
+          "correctIndex": 1,
+          "explanation": "The Boer War (1899-1902) was fought between Britain and the Boers (Dutch settlers) in South Africa.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which of the following is a play by William Shakespeare?",
+          "choices": ["Pride and Prejudice", "A Midsummer Night's Dream", "Wuthering Heights", "Robinson Crusoe"],
+          "correctIndex": 1,
+          "explanation": "A Midsummer Night's Dream is one of Shakespeare's most famous comedies. Other notable works include Hamlet, Romeo and Juliet, and Macbeth.",
+          "difficulty": 1
+        },
+        {
+          "text": "Where was William Shakespeare born?",
+          "choices": ["London", "Oxford", "Stratford-upon-Avon", "Canterbury"],
+          "correctIndex": 2,
+          "explanation": "William Shakespeare was born in Stratford-upon-Avon in 1564.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the Elizabethan period known for?",
+          "choices": ["The Industrial Revolution", "A golden age of exploration, arts, and literature during the reign of Elizabeth I", "The English Civil War", "The creation of the welfare state"],
+          "correctIndex": 1,
+          "explanation": "The Elizabethan period (1558-1603) is considered a golden age of English history, known for exploration, literature (Shakespeare), and the defeat of the Spanish Armada.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was Robert Burns?",
+          "choices": ["An English painter", "A Scottish poet known as the national poet of Scotland", "An Irish playwright", "A Welsh historian"],
+          "correctIndex": 1,
+          "explanation": "Robert Burns (1759-1796) is Scotland's national poet, famous for poems like Auld Lang Syne and Address to a Haggis.",
+          "difficulty": 1
+        },
+        {
+          "text": "When was slavery abolished throughout the British Empire?",
+          "choices": ["1807", "1833", "1865", "1901"],
+          "correctIndex": 1,
+          "explanation": "The Emancipation Act of 1833 abolished slavery throughout the British Empire. The slave trade had been banned earlier in 1807.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who were the Normans?",
+          "choices": ["A Celtic tribe from Wales", "People from Normandy in northern France who conquered England in 1066", "Germanic tribes who settled after the Romans left", "Scandinavian raiders who attacked coastal towns"],
+          "correctIndex": 1,
+          "explanation": "The Normans were from Normandy in northern France. William of Normandy conquered England in 1066.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the significance of the Habeas Corpus Act of 1679?",
+          "choices": ["It established freedom of the press", "It gave the right to a fair trial and prevented unlawful imprisonment", "It abolished the slave trade", "It created the House of Lords"],
+          "correctIndex": 1,
+          "explanation": "The Habeas Corpus Act 1679 ensured that no person could be held in prison without a trial. It remains a fundamental principle of British law.",
+          "difficulty": 3
+        },
+        {
+          "text": "What was the Enlightenment?",
+          "choices": ["A religious movement", "An intellectual movement in the 18th century emphasising reason and science", "A political revolution", "A literary genre"],
+          "correctIndex": 1,
+          "explanation": "The Enlightenment was an 18th-century intellectual movement that emphasised reason, science, and individual rights. Key British figures include David Hume and Adam Smith.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was Adam Smith?",
+          "choices": ["A famous military general", "A Scottish economist who wrote The Wealth of Nations", "A Victorian inventor", "A medieval monk"],
+          "correctIndex": 1,
+          "explanation": "Adam Smith (1723-1790) was a Scottish economist and philosopher, known as the 'father of modern economics' for his book The Wealth of Nations.",
+          "difficulty": 2
+        },
+        {
+          "text": "What did the Reform Act of 1832 do?",
+          "choices": ["Abolished slavery", "Gave more people the right to vote and reduced corruption in elections", "Established the NHS", "Created the House of Lords"],
+          "correctIndex": 1,
+          "explanation": "The Reform Act 1832 extended voting rights to more men and reformed the electoral system by reducing rotten boroughs.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Battle of Trafalgar?",
+          "choices": ["A battle in the English Civil War", "A naval battle in 1805 where the British fleet defeated Napoleon's forces", "A World War I battle", "A battle during the Wars of the Roses"],
+          "correctIndex": 1,
+          "explanation": "The Battle of Trafalgar (1805) was a naval victory for Britain against Napoleon's combined French and Spanish fleets. Admiral Nelson was killed during the battle.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was Admiral Nelson?",
+          "choices": ["A World War II general", "A naval commander who won the Battle of Trafalgar but died in the battle", "A medieval knight", "A Victorian politician"],
+          "correctIndex": 1,
+          "explanation": "Admiral Horatio Nelson (1758-1805) was a famous British naval commander. He won the Battle of Trafalgar against Napoleon's fleet but was killed during the battle. Nelson's Column in Trafalgar Square honours him.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Battle of Waterloo?",
+          "choices": ["A battle in World War I", "The final defeat of Napoleon by the Duke of Wellington in 1815", "A naval battle against Spain", "A battle during the English Civil War"],
+          "correctIndex": 1,
+          "explanation": "The Battle of Waterloo (1815) was fought in Belgium. The Duke of Wellington defeated Napoleon, ending the Napoleonic Wars.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was the Duke of Wellington?",
+          "choices": ["A medieval king", "The military leader who defeated Napoleon at Waterloo and later became Prime Minister", "A World War I general", "A famous explorer"],
+          "correctIndex": 1,
+          "explanation": "The Duke of Wellington defeated Napoleon at Waterloo in 1815 and later served as Prime Minister.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was significant about the year 1833 regarding slavery?",
+          "choices": ["The slave trade was banned", "Slavery was abolished throughout the British Empire", "The first anti-slavery society was formed", "Slaves were given the right to vote"],
+          "correctIndex": 1,
+          "explanation": "The Emancipation Act of 1833 abolished slavery throughout the British Empire. This came after the slave trade was banned in 1807.",
+          "difficulty": 2
+        },
+        {
+          "text": "What did women over 30 gain in 1918?",
+          "choices": ["The right to own property", "The right to vote", "The right to divorce", "The right to attend university"],
+          "correctIndex": 1,
+          "explanation": "In 1918, women over 30 who met certain property qualifications were given the right to vote for the first time. Equal voting rights with men came in 1928.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Stone Age in Britain?",
+          "choices": ["The period when Romans ruled Britain", "The earliest period of human history when tools were made from stone", "The Viking era", "The medieval period"],
+          "correctIndex": 1,
+          "explanation": "The Stone Age is the earliest known period of human activity in Britain, when people used tools made of stone. It includes the building of Stonehenge.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is Stonehenge?",
+          "choices": ["A Roman fort", "A prehistoric stone monument in Wiltshire built during the Stone and Bronze Ages", "A medieval castle", "A Victorian-era monument"],
+          "correctIndex": 1,
+          "explanation": "Stonehenge is a prehistoric monument in Wiltshire, England, built in stages over thousands of years. Its exact purpose remains debated.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who were the Celts?",
+          "choices": ["Roman soldiers stationed in Britain", "Iron Age people who lived in Britain before the Romans came", "Anglo-Saxon settlers", "Norman invaders"],
+          "correctIndex": 1,
+          "explanation": "The Celts were Iron Age people who lived in Britain and much of Europe before and during the Roman period. Celtic languages survive in Welsh, Gaelic, and Irish.",
+          "difficulty": 1
+        },
+        {
+          "text": "What did the Romans bring to Britain?",
+          "choices": ["Democracy and Parliament", "Roads, public buildings, and a system of law", "Printing and gunpowder", "Railways and factories"],
+          "correctIndex": 1,
+          "explanation": "The Romans built roads, towns, forts, and public buildings. They also introduced a legal system and new agricultural practices.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who wrote 'A Christmas Carol'?",
+          "choices": ["Jane Austen", "William Shakespeare", "Charles Dickens", "Thomas Hardy"],
+          "correctIndex": 2,
+          "explanation": "A Christmas Carol was written by Charles Dickens in 1843. It tells the story of Ebenezer Scrooge's transformation on Christmas Eve.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who wrote the Brontë novels?",
+          "choices": ["Jane Austen", "Charlotte, Emily, and Anne Brontë", "George Eliot", "Charles Dickens"],
+          "correctIndex": 1,
+          "explanation": "The Brontë sisters — Charlotte (Jane Eyre), Emily (Wuthering Heights), and Anne (The Tenant of Wildfell Hall) — were famous Victorian novelists from Yorkshire.",
+          "difficulty": 2
+        },
+        {
+          "text": "What contribution did Alexander Fleming make?",
+          "choices": ["He invented the telephone", "He discovered penicillin", "He developed the jet engine", "He invented the World Wide Web"],
+          "correctIndex": 1,
+          "explanation": "Alexander Fleming (1881-1955) discovered penicillin in 1928, one of the most important medical discoveries in history.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the Great Depression?",
+          "choices": ["A period of political instability in the 18th century", "A severe worldwide economic downturn in the 1930s that caused high unemployment", "A military conflict in Europe", "A plague in the 14th century"],
+          "correctIndex": 1,
+          "explanation": "The Great Depression was a severe global economic downturn in the 1930s that led to mass unemployment and hardship in the UK and worldwide.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the significance of the Atlantic Charter of 1941?",
+          "choices": ["It ended World War I", "It was an agreement between Churchill and Roosevelt setting out goals for the post-war world", "It established NATO", "It created the European Union"],
+          "correctIndex": 1,
+          "explanation": "The Atlantic Charter was a joint declaration by Winston Churchill and Franklin D. Roosevelt in 1941, outlining their vision for the post-war world.",
+          "difficulty": 3
+        },
+        {
+          "text": "What happened to the British Empire after World War II?",
+          "choices": ["It expanded significantly", "Many colonies gained independence through decolonisation", "It remained largely unchanged", "It was dissolved by Parliament"],
+          "correctIndex": 1,
+          "explanation": "After World War II, the British Empire was dismantled through decolonisation. Many countries in Africa, Asia, and the Caribbean gained independence.",
+          "difficulty": 1
+        },
+        {
+          "text": "What was the Windrush generation?",
+          "choices": ["Soldiers who fought in World War I", "People from the Caribbean who came to the UK from 1948 onwards to help rebuild the country", "Scottish settlers in Northern Ireland", "Irish immigrants during the Great Famine"],
+          "correctIndex": 1,
+          "explanation": "The Windrush generation refers to people from Caribbean countries who came to the UK from 1948 onwards, named after the ship HMT Empire Windrush.",
+          "difficulty": 2
         }
       ]
     },
@@ -308,6 +1169,321 @@
           "choices": ["The Tower of London", "Edinburgh Castle", "Buckingham Palace", "Stonehenge"],
           "correctIndex": 1,
           "explanation": "Edinburgh Castle is a historic fortress that dominates the Edinburgh skyline and is one of Scotland's most visited attractions.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who is the patron saint of Wales?",
+          "choices": ["St George", "St David", "St Andrew", "St Patrick"],
+          "correctIndex": 1,
+          "explanation": "St David is the patron saint of Wales. His feast day is 1 March.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who is the patron saint of Ireland?",
+          "choices": ["St George", "St David", "St Andrew", "St Patrick"],
+          "correctIndex": 3,
+          "explanation": "St Patrick is the patron saint of Ireland and Northern Ireland. His feast day is 17 March.",
+          "difficulty": 1
+        },
+        {
+          "text": "When is St Andrew's Day?",
+          "choices": ["1 March", "17 March", "23 April", "30 November"],
+          "correctIndex": 3,
+          "explanation": "St Andrew's Day is on 30 November. St Andrew is the patron saint of Scotland.",
+          "difficulty": 2
+        },
+        {
+          "text": "When is St David's Day?",
+          "choices": ["1 March", "17 March", "23 April", "30 November"],
+          "correctIndex": 0,
+          "explanation": "St David's Day is on 1 March. St David is the patron saint of Wales.",
+          "difficulty": 2
+        },
+        {
+          "text": "When is St Patrick's Day?",
+          "choices": ["1 March", "17 March", "23 April", "30 November"],
+          "correctIndex": 1,
+          "explanation": "St Patrick's Day is on 17 March. St Patrick is the patron saint of Ireland.",
+          "difficulty": 2
+        },
+        {
+          "text": "What was the Gunpowder Plot?",
+          "choices": ["An attempt to invade Scotland", "A plot to blow up the Houses of Parliament in 1605", "A plan to assassinate Queen Victoria", "A plot during the English Civil War"],
+          "correctIndex": 1,
+          "explanation": "The Gunpowder Plot of 1605 was a failed attempt by Guy Fawkes and others to blow up the Houses of Parliament and kill King James I.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the BBC?",
+          "choices": ["A private television company", "The British Broadcasting Corporation — a publicly funded broadcaster", "A government ministry", "A newspaper publisher"],
+          "correctIndex": 1,
+          "explanation": "The BBC (British Broadcasting Corporation) is the UK's public broadcaster, funded by the television licence fee. It was established in 1922.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who invented the World Wide Web?",
+          "choices": ["Bill Gates", "Steve Jobs", "Tim Berners-Lee", "Alan Turing"],
+          "correctIndex": 2,
+          "explanation": "Sir Tim Berners-Lee, a British computer scientist, invented the World Wide Web in 1989.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who was Alexander Graham Bell?",
+          "choices": ["The inventor of television", "A Scottish-born inventor who is credited with inventing the telephone", "The inventor of the jet engine", "A famous painter"],
+          "correctIndex": 1,
+          "explanation": "Alexander Graham Bell (1847-1922) was born in Edinburgh, Scotland. He is credited with inventing the telephone in 1876.",
+          "difficulty": 1
+        },
+        {
+          "text": "Who developed the jet engine?",
+          "choices": ["Isambard Kingdom Brunel", "Alexander Graham Bell", "Sir Frank Whittle", "Tim Berners-Lee"],
+          "correctIndex": 2,
+          "explanation": "Sir Frank Whittle (1907-1996) was a British engineer who developed the jet engine.",
+          "difficulty": 2
+        },
+        {
+          "text": "Which of the following sports originated in the UK?",
+          "choices": ["Baseball", "Basketball", "Golf", "Volleyball"],
+          "correctIndex": 2,
+          "explanation": "Golf originated in Scotland. Other sports that originated in the UK include football, rugby, cricket, and tennis.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the FA Cup?",
+          "choices": ["A rugby tournament", "The oldest football cup competition in the world", "A cricket championship", "A tennis tournament"],
+          "correctIndex": 1,
+          "explanation": "The FA Cup (Football Association Challenge Cup) is the oldest football cup competition in the world, first played in 1871.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is Wimbledon famous for?",
+          "choices": ["A famous football stadium", "The oldest tennis tournament in the world", "A horse racing event", "A cricket ground"],
+          "correctIndex": 1,
+          "explanation": "The Wimbledon Championships is the oldest tennis tournament in the world, first played in 1877. It is played on grass courts.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Ashes?",
+          "choices": ["A football rivalry between England and Germany", "A cricket series played between England and Australia", "A rugby competition", "A horse racing event"],
+          "correctIndex": 1,
+          "explanation": "The Ashes is a Test cricket series played between England and Australia. It has been contested since 1882.",
+          "difficulty": 2
+        },
+        {
+          "text": "Where is the Grand National held?",
+          "choices": ["Ascot", "Epsom", "Aintree, Liverpool", "Cheltenham"],
+          "correctIndex": 2,
+          "explanation": "The Grand National is a famous horse race held annually at Aintree Racecourse near Liverpool.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Turner Prize?",
+          "choices": ["A literary award", "An annual prize for contemporary art", "A music award", "A science prize"],
+          "correctIndex": 1,
+          "explanation": "The Turner Prize is an annual award for contemporary visual art, named after the painter JMW Turner.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was JMW Turner?",
+          "choices": ["A Victorian novelist", "A landscape painter known for his dramatic seascapes and use of light", "A medieval architect", "A World War II general"],
+          "correctIndex": 1,
+          "explanation": "JMW Turner (1775-1851) was an English Romantic painter known for his landscapes and seascapes, particularly his use of light and colour.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was John Constable?",
+          "choices": ["A Victorian politician", "A landscape painter famous for scenes of the English countryside", "A medieval king", "A famous architect"],
+          "correctIndex": 1,
+          "explanation": "John Constable (1776-1837) was an English Romantic painter known for his landscapes of the English countryside, especially The Hay Wain.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who were The Beatles?",
+          "choices": ["A classical music ensemble", "A rock band from Liverpool who became one of the most influential groups in music history", "A folk band from Scotland", "A comedy troupe"],
+          "correctIndex": 1,
+          "explanation": "The Beatles were a rock band from Liverpool formed in 1960. Members were John Lennon, Paul McCartney, George Harrison, and Ringo Starr.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Edinburgh Festival?",
+          "choices": ["A food festival", "One of the world's largest arts festivals, held annually in Edinburgh", "A rugby tournament", "A political conference"],
+          "correctIndex": 1,
+          "explanation": "The Edinburgh Festival (including the Edinburgh Fringe) is one of the largest arts festivals in the world, held every August.",
+          "difficulty": 1
+        },
+        {
+          "text": "What flower is worn on Remembrance Day?",
+          "choices": ["A rose", "A daffodil", "A poppy", "A thistle"],
+          "correctIndex": 2,
+          "explanation": "People wear red poppies on Remembrance Day to honour those who have died in conflicts. The poppy is associated with the battlefields of World War I.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the national flower of England?",
+          "choices": ["The thistle", "The daffodil", "The rose", "The shamrock"],
+          "correctIndex": 2,
+          "explanation": "The rose is the national flower of England.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the national flower of Scotland?",
+          "choices": ["The rose", "The thistle", "The daffodil", "The shamrock"],
+          "correctIndex": 1,
+          "explanation": "The thistle is the national flower of Scotland.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the national flower of Wales?",
+          "choices": ["The rose", "The thistle", "The daffodil", "The shamrock"],
+          "correctIndex": 2,
+          "explanation": "The daffodil is the national flower of Wales. The leek is also a national emblem.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the national flower of Northern Ireland?",
+          "choices": ["The rose", "The thistle", "The daffodil", "The shamrock"],
+          "correctIndex": 3,
+          "explanation": "The shamrock is associated with Northern Ireland (and Ireland as a whole).",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Brit Awards?",
+          "choices": ["A film award ceremony", "The annual British pop music awards", "A literary prize", "A sports award"],
+          "correctIndex": 1,
+          "explanation": "The Brit Awards (or BRITs) is an annual pop music awards ceremony held in the UK.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Mercury Prize?",
+          "choices": ["A science award", "An annual music prize for the best British or Irish album of the year", "A literary award", "A film award"],
+          "correctIndex": 1,
+          "explanation": "The Mercury Prize is awarded annually for the best album from the UK or Ireland.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Laurence Olivier Awards ceremony?",
+          "choices": ["A ceremony for the best in cinema", "The most prestigious awards for professional theatre in London", "An awards ceremony for classical music", "A ceremony for the best in television"],
+          "correctIndex": 1,
+          "explanation": "The Laurence Olivier Awards are the most prestigious awards for professional theatre in London, named after the actor Laurence Olivier.",
+          "difficulty": 3
+        },
+        {
+          "text": "What is the Booker Prize?",
+          "choices": ["A music award", "A prestigious literary prize for the best English-language novel", "A film award", "A science prize"],
+          "correctIndex": 1,
+          "explanation": "The Booker Prize (formerly the Man Booker Prize) is one of the most prestigious literary prizes, awarded annually for the best novel written in English.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who was Alan Turing?",
+          "choices": ["A famous Victorian poet", "A mathematician and computer scientist who helped break German codes in World War II", "A medieval explorer", "A 20th-century painter"],
+          "correctIndex": 1,
+          "explanation": "Alan Turing (1912-1954) was a mathematician and computer scientist. He helped break the German Enigma code during WWII and is considered the father of modern computing.",
+          "difficulty": 1
+        },
+        {
+          "text": "What major sporting event is held at Lord's Cricket Ground?",
+          "choices": ["Football matches", "Rugby matches", "International cricket matches", "Tennis tournaments"],
+          "correctIndex": 2,
+          "explanation": "Lord's Cricket Ground in London is known as the 'Home of Cricket' and hosts major international cricket matches.",
+          "difficulty": 2
+        },
+        {
+          "text": "What does the NHS provide?",
+          "choices": ["Only emergency treatment", "Free healthcare at the point of use, funded by taxation", "Healthcare only for UK citizens", "Low-cost healthcare with a monthly fee"],
+          "correctIndex": 1,
+          "explanation": "The NHS provides healthcare free at the point of use, funded through taxation. It covers everyone legally resident in the UK.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is Mother's Day called in the UK?",
+          "choices": ["Mother's Day", "Mothering Sunday", "Maternal Day", "Family Day"],
+          "correctIndex": 1,
+          "explanation": "In the UK, Mother's Day is traditionally called Mothering Sunday. It falls three weeks before Easter Sunday.",
+          "difficulty": 2
+        },
+        {
+          "text": "What happens on Boxing Day?",
+          "choices": ["A boxing tournament is held", "It is the day after Christmas Day (26 December), traditionally a day for giving gifts to tradespeople", "People exchange Christmas gifts", "It is the last day of the year"],
+          "correctIndex": 1,
+          "explanation": "Boxing Day is 26 December, the day after Christmas. It is a public holiday. Traditionally, it was a day when servants and tradespeople received gifts.",
+          "difficulty": 1
+        },
+        {
+          "text": "What happens during the Edinburgh Fringe Festival?",
+          "choices": ["It is a science fair", "It is the world's largest arts festival with theatre, comedy, music, and dance", "It is a food festival", "It is a political convention"],
+          "correctIndex": 1,
+          "explanation": "The Edinburgh Fringe is the world's largest arts festival, featuring thousands of performances of theatre, comedy, music, dance, and more every August.",
+          "difficulty": 1
+        },
+        {
+          "text": "What are bank holidays?",
+          "choices": ["Days when banks are open for longer hours", "Public holidays when most businesses and schools are closed", "Days when bank interest rates change", "Holidays only for bank employees"],
+          "correctIndex": 1,
+          "explanation": "Bank holidays are public holidays in the UK when most businesses and schools close. They include Christmas Day, Easter Monday, and the first Monday in May.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which sport uses an oval-shaped ball and is played with 15 players per side?",
+          "choices": ["Football", "Cricket", "Rugby union", "Hockey"],
+          "correctIndex": 2,
+          "explanation": "Rugby union is played with an oval ball and 15 players per side. Rugby originated at Rugby School in Warwickshire.",
+          "difficulty": 1
+        },
+        {
+          "text": "Where did the game of rugby originate?",
+          "choices": ["London", "Edinburgh", "Rugby School in Warwickshire", "Cardiff"],
+          "correctIndex": 2,
+          "explanation": "Rugby is said to have originated at Rugby School in Warwickshire, England, in the 19th century.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Six Nations Championship?",
+          "choices": ["A football tournament", "An international rugby union competition between England, Scotland, Wales, Ireland, France, and Italy", "A cricket series", "A tennis tournament"],
+          "correctIndex": 1,
+          "explanation": "The Six Nations is an annual international rugby union competition between England, Scotland, Wales, Ireland, France, and Italy.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the significance of the Globe Theatre?",
+          "choices": ["It is where Parliament first met", "It is associated with William Shakespeare and his plays were performed there", "It is the oldest church in London", "It is where the Magna Carta was signed"],
+          "correctIndex": 1,
+          "explanation": "The Globe Theatre in London is associated with William Shakespeare. A reconstruction of it stands on the South Bank of the Thames today.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Royal Academy of Arts?",
+          "choices": ["A university in London", "An institution dedicated to promoting the visual arts through exhibitions and education", "A museum of natural history", "A performing arts school"],
+          "correctIndex": 1,
+          "explanation": "The Royal Academy of Arts, founded in 1768, is an institution in London dedicated to promoting art through exhibitions and education.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is pantomime (panto)?",
+          "choices": ["A type of opera", "A traditional form of musical theatre comedy, usually performed at Christmas", "A ballet performance", "A type of puppet show"],
+          "correctIndex": 1,
+          "explanation": "Pantomime (panto) is a traditional form of British musical comedy theatre, usually performed during the Christmas season and based on fairy tales.",
+          "difficulty": 1
+        },
+        {
+          "text": "What traditional food is associated with Scotland?",
+          "choices": ["Fish and chips", "Haggis", "Cornish pasty", "Welsh rarebit"],
+          "correctIndex": 1,
+          "explanation": "Haggis is a traditional Scottish dish. It is traditionally served on Burns Night (25 January) to celebrate the poet Robert Burns.",
+          "difficulty": 1
+        },
+        {
+          "text": "When is Burns Night celebrated?",
+          "choices": ["1 January", "25 January", "14 February", "1 March"],
+          "correctIndex": 1,
+          "explanation": "Burns Night is celebrated on 25 January, the birthday of the Scottish poet Robert Burns. It typically involves eating haggis and reciting his poetry.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the national anthem of the UK?",
+          "choices": ["Rule, Britannia!", "Jerusalem", "God Save the King", "Land of Hope and Glory"],
+          "correctIndex": 2,
+          "explanation": "The national anthem of the UK is God Save the King (or God Save the Queen, depending on the reigning monarch).",
           "difficulty": 1
         }
       ]
@@ -418,6 +1594,251 @@
           "choices": ["Be a UK citizen", "Be registered on the electoral register", "Have lived in the UK for at least 5 years", "Have a National Insurance number"],
           "correctIndex": 1,
           "explanation": "To vote in UK elections, you must be registered on the electoral register. British, Irish, and qualifying Commonwealth citizens can vote.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Scottish Parliament called?",
+          "choices": ["The Senate", "The Scottish Assembly", "The Scottish Parliament (Holyrood)", "The Scottish Congress"],
+          "correctIndex": 2,
+          "explanation": "The Scottish Parliament sits at Holyrood in Edinburgh. It has powers over areas such as education, health, and Scottish law.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Welsh parliament called?",
+          "choices": ["The Welsh Assembly", "The Senedd (Welsh Parliament)", "The Welsh Congress", "The Welsh Senate"],
+          "correctIndex": 1,
+          "explanation": "The Welsh parliament is called the Senedd Cymru (Welsh Parliament). It sits in Cardiff Bay.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Northern Ireland Assembly?",
+          "choices": ["A council that advises the UK government", "The devolved legislature for Northern Ireland, based at Stormont", "A branch of the Irish Parliament", "A court in Northern Ireland"],
+          "correctIndex": 1,
+          "explanation": "The Northern Ireland Assembly is the devolved legislature for Northern Ireland, based at Stormont in Belfast.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Commonwealth?",
+          "choices": ["A military alliance", "A group of countries, most of which were part of the British Empire, that cooperate together", "A trading bloc like the EU", "A charity organisation"],
+          "correctIndex": 1,
+          "explanation": "The Commonwealth is a voluntary association of 56 countries, most of which were formerly part of the British Empire.",
+          "difficulty": 1
+        },
+        {
+          "text": "Is the UK a member of the United Nations (UN)?",
+          "choices": ["No", "Yes, and it is a permanent member of the UN Security Council", "Yes, but only as an observer", "It left the UN in 2020"],
+          "correctIndex": 1,
+          "explanation": "The UK is a founding member of the United Nations and holds one of the five permanent seats on the UN Security Council.",
+          "difficulty": 1
+        },
+        {
+          "text": "Is the UK a member of NATO?",
+          "choices": ["No", "Yes", "It was but left recently", "Only England is a member"],
+          "correctIndex": 1,
+          "explanation": "The UK is a founding member of NATO (North Atlantic Treaty Organization), a military alliance formed in 1949.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the role of the civil service?",
+          "choices": ["To run political campaigns", "To implement government policy and deliver public services in a politically neutral way", "To serve in the armed forces", "To represent the UK abroad"],
+          "correctIndex": 1,
+          "explanation": "The civil service implements government policy and delivers public services. Civil servants are politically neutral and serve whichever government is in power.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is a local council responsible for?",
+          "choices": ["National defence", "Local services such as education, housing, roads, and rubbish collection", "Foreign policy", "Setting income tax rates"],
+          "correctIndex": 1,
+          "explanation": "Local councils are responsible for delivering local services including education, housing, planning, roads, rubbish collection, and libraries.",
+          "difficulty": 1
+        },
+        {
+          "text": "How are local councillors chosen?",
+          "choices": ["They are appointed by the government", "They are elected by local residents", "They are chosen by MPs", "They inherit the position"],
+          "correctIndex": 1,
+          "explanation": "Local councillors are elected by residents in local elections. They represent their ward or division on the council.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the role of the House of Lords?",
+          "choices": ["To run the government", "To suggest amendments to and scrutinise bills proposed by the House of Commons", "To elect the Prime Minister", "To command the armed forces"],
+          "correctIndex": 1,
+          "explanation": "The House of Lords reviews and suggests amendments to laws proposed by the House of Commons. It acts as a check on the elected chamber.",
+          "difficulty": 2
+        },
+        {
+          "text": "How are members of the House of Lords chosen?",
+          "choices": ["They are all elected by the public", "They are appointed (life peers) or inherit their position (hereditary peers), or are bishops", "They are chosen by the Prime Minister alone", "They are elected by MPs"],
+          "correctIndex": 1,
+          "explanation": "The House of Lords includes life peers (appointed), a limited number of hereditary peers, and bishops of the Church of England.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is a National Insurance number?",
+          "choices": ["A bank account number", "A unique personal number used for tax and benefits", "A passport number", "A driving licence number"],
+          "correctIndex": 1,
+          "explanation": "A National Insurance number is a unique personal number used to track your National Insurance contributions and to access certain government services.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is council tax?",
+          "choices": ["A tax on goods you buy", "A tax on your income", "A local tax on domestic properties to pay for local services", "A tax on business profits"],
+          "correctIndex": 2,
+          "explanation": "Council tax is a local tax on domestic properties. The amount depends on the value of your property and your local council.",
+          "difficulty": 1
+        },
+        {
+          "text": "At what age must you have a driving licence to drive a car in the UK?",
+          "choices": ["15", "16", "17", "18"],
+          "correctIndex": 2,
+          "explanation": "You must be at least 17 years old to hold a full driving licence for a car in the UK.",
+          "difficulty": 1
+        },
+        {
+          "text": "Which side of the road do people drive on in the UK?",
+          "choices": ["The right", "The left", "Either side", "It varies by region"],
+          "correctIndex": 1,
+          "explanation": "In the UK, vehicles drive on the left-hand side of the road.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is legal aid?",
+          "choices": ["Free legal advice available to anyone", "Help with legal costs for people who cannot afford to pay for it themselves", "A government law firm", "A type of court"],
+          "correctIndex": 1,
+          "explanation": "Legal aid provides financial help for people who cannot afford legal representation. Eligibility depends on income and the type of case.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is an ombudsman?",
+          "choices": ["A type of judge", "An independent person who investigates complaints against public organisations", "A police officer", "A government minister"],
+          "correctIndex": 1,
+          "explanation": "An ombudsman is an independent official who investigates complaints from members of the public about government departments or other public organisations.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the monarch's role in Parliament?",
+          "choices": ["The monarch debates and votes on laws", "The monarch gives Royal Assent to approve new laws passed by Parliament", "The monarch writes all new laws", "The monarch has no role in Parliament"],
+          "correctIndex": 1,
+          "explanation": "The monarch gives Royal Assent to bills that have been passed by both Houses of Parliament, turning them into law. This is a formal process.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the Cabinet?",
+          "choices": ["A committee of judges", "A group of senior ministers chosen by the Prime Minister to run government departments", "A panel of advisors to the monarch", "A group of civil servants"],
+          "correctIndex": 1,
+          "explanation": "The Cabinet is made up of about 20 senior ministers (Secretaries of State) chosen by the Prime Minister. They are responsible for major government departments.",
+          "difficulty": 2
+        },
+        {
+          "text": "What does the Chancellor of the Exchequer do?",
+          "choices": ["Runs the Foreign Office", "Is responsible for the economy and government finances", "Commands the armed forces", "Oversees the legal system"],
+          "correctIndex": 1,
+          "explanation": "The Chancellor of the Exchequer is responsible for the UK's economic and financial matters, including setting the budget.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the role of the opposition in Parliament?",
+          "choices": ["To agree with everything the government proposes", "To scrutinise and challenge the government's policies", "To represent foreign governments", "To manage the civil service"],
+          "correctIndex": 1,
+          "explanation": "The opposition (usually the second-largest party) scrutinises the government, questions its policies, and proposes alternatives.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Shadow Cabinet?",
+          "choices": ["A secret government committee", "Senior members of the opposition who 'shadow' government ministers", "A group of retired politicians", "A committee of the House of Lords"],
+          "correctIndex": 1,
+          "explanation": "The Shadow Cabinet is made up of senior opposition politicians who each 'shadow' a government minister, scrutinising their department's work.",
+          "difficulty": 2
+        },
+        {
+          "text": "Who can vote in UK elections?",
+          "choices": ["Only people born in the UK", "UK, Irish, and qualifying Commonwealth citizens aged 18 or over who are on the electoral register", "Anyone living in the UK", "Only people who pay taxes"],
+          "correctIndex": 1,
+          "explanation": "British, Irish, and qualifying Commonwealth citizens who are 18 or over and registered on the electoral register can vote in UK elections.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the purpose of the electoral register?",
+          "choices": ["To record criminal convictions", "To list everyone who is eligible and registered to vote", "To track immigration", "To collect taxes"],
+          "correctIndex": 1,
+          "explanation": "The electoral register is a list of everyone who is registered to vote. You must be on the register to vote in elections.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is a magistrate?",
+          "choices": ["A senior police officer", "A volunteer who helps judge minor criminal cases in a Magistrates' Court", "A government lawyer", "A prison warden"],
+          "correctIndex": 1,
+          "explanation": "Magistrates are trained volunteers who hear cases in Magistrates' Courts. They deal with less serious criminal cases and some civil matters.",
+          "difficulty": 2
+        },
+        {
+          "text": "What type of cases are heard in the Crown Court?",
+          "choices": ["Minor traffic offences", "Serious criminal cases, often with a jury", "Small claims disputes", "Immigration cases"],
+          "correctIndex": 1,
+          "explanation": "The Crown Court hears serious criminal cases such as murder, robbery, and rape. Cases are tried by a judge and jury.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is the minimum age for buying alcohol in the UK?",
+          "choices": ["16", "18", "20", "21"],
+          "correctIndex": 1,
+          "explanation": "You must be 18 or over to buy alcohol in the UK.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the minimum age for buying tobacco products in the UK?",
+          "choices": ["16", "18", "20", "21"],
+          "correctIndex": 1,
+          "explanation": "You must be 18 or over to buy tobacco products in the UK.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is the Palace of Westminster?",
+          "choices": ["The official home of the monarch", "The building where the Houses of Parliament sit", "A museum in London", "The Supreme Court building"],
+          "correctIndex": 1,
+          "explanation": "The Palace of Westminster is the building in London where the House of Commons and House of Lords meet.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is a by-election?",
+          "choices": ["A general election", "An election held in a single constituency when a seat becomes vacant between general elections", "A local council election", "An election for the House of Lords"],
+          "correctIndex": 1,
+          "explanation": "A by-election is held in a constituency when the sitting MP dies, resigns, or is disqualified between general elections.",
+          "difficulty": 2
+        },
+        {
+          "text": "What is a 'hung parliament'?",
+          "choices": ["A parliament that has been dissolved", "When no single party wins enough seats to form a majority government", "When Parliament is suspended", "When the Prime Minister resigns"],
+          "correctIndex": 1,
+          "explanation": "A hung parliament occurs when no party wins a majority of seats in the House of Commons. The largest party may form a minority government or a coalition.",
+          "difficulty": 3
+        },
+        {
+          "text": "What is a coalition government?",
+          "choices": ["A government run by the civil service", "A government formed by two or more parties working together to create a majority", "A temporary government during emergencies", "A government led by the House of Lords"],
+          "correctIndex": 1,
+          "explanation": "A coalition government is formed when two or more political parties agree to work together to create a majority in the House of Commons.",
+          "difficulty": 2
+        },
+        {
+          "text": "What happens at Prime Minister's Questions (PMQs)?",
+          "choices": ["The Prime Minister interviews new ministers", "MPs question the Prime Minister about government policy, usually weekly", "The Prime Minister delivers a speech to the nation", "The Prime Minister meets with foreign leaders"],
+          "correctIndex": 1,
+          "explanation": "Prime Minister's Questions (PMQs) takes place weekly in the House of Commons. MPs, including the Leader of the Opposition, question the Prime Minister.",
+          "difficulty": 1
+        },
+        {
+          "text": "What is a whip in Parliament?",
+          "choices": ["A type of punishment", "An MP responsible for ensuring party members vote according to the party line", "A type of parliamentary motion", "A senior civil servant"],
+          "correctIndex": 1,
+          "explanation": "A whip is an MP or Lord appointed by a political party to ensure that members attend debates and vote according to the party's position.",
+          "difficulty": 3
+        },
+        {
+          "text": "What is a referendum?",
+          "choices": ["A type of court case", "A vote in which all eligible voters are asked to decide on a specific question", "A debate in Parliament", "A petition to the government"],
+          "correctIndex": 1,
+          "explanation": "A referendum is a vote in which the entire electorate is invited to accept or reject a particular proposal. The 2016 EU referendum is an example.",
           "difficulty": 1
         }
       ]
