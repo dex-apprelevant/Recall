@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct QuizResultView: View {
+    let mode: QuizMode
     let correct: Int
     let total: Int
     let onDismiss: () -> Void
@@ -9,14 +10,31 @@ struct QuizResultView: View {
         total == 0 ? 0 : Double(correct) / Double(total)
     }
 
+    private var isExamPass: Bool {
+        correct >= QuizEngine.examPassingScore
+    }
+
     private var message: String {
+        if mode == .exam {
+            return isExamPass ? "Passed" : "Not passed"
+        }
         if percentage >= 0.9 { return "Excellent!" }
         if percentage >= 0.75 { return "Great job!" }
         if percentage >= 0.5 { return "Not bad!" }
         return "Keep studying!"
     }
 
+    private var detail: String {
+        if mode == .exam {
+            return "\(correct) out of \(total) — pass mark \(QuizEngine.examPassingScore)"
+        }
+        return "\(correct) out of \(total)"
+    }
+
     private var ringColor: Color {
+        if mode == .exam {
+            return isExamPass ? Theme.Colors.correct : Theme.Colors.incorrect
+        }
         if percentage >= 0.75 { return Theme.Colors.correct }
         if percentage >= 0.5 { return Theme.Colors.streakGold }
         return Theme.Colors.incorrect
@@ -38,7 +56,7 @@ struct QuizResultView: View {
                     .font(.title2.weight(.bold))
                     .foregroundStyle(Theme.Colors.textPrimary)
 
-                Text("\(correct) out of \(total)")
+                Text(detail)
                     .font(.headline)
                     .foregroundStyle(Theme.Colors.textSecondary)
             }

@@ -15,6 +15,7 @@ struct QuizView: View {
             if let vm = viewModel {
                 if vm.isComplete {
                     QuizResultView(
+                        mode: vm.mode,
                         correct: vm.correctCount,
                         total: vm.totalQuestions,
                         onDismiss: { dismiss() }

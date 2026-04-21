@@ -102,7 +102,7 @@ struct TopicDetailView: View {
                         QuizModeRow(
                             icon: "doc.text.fill",
                             title: "Exam",
-                            subtitle: "All \(topic.questions.count) questions",
+                            subtitle: "\(QuizEngine.examQuestionCount) questions · pass at \(QuizEngine.examPassingScore)",
                             color: Theme.Colors.correct
                         )
                     }

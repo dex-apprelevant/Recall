@@ -42,8 +42,11 @@ struct QuizEngine {
         }.prefix(limit))
     }
 
+    static let examQuestionCount = 24
+    static let examPassingScore = 18
+
     static func questionsForExam(from questions: [Question]) -> [Question] {
-        questions.shuffled()
+        Array(questions.shuffled().prefix(examQuestionCount))
     }
 
     struct FrequentlyWrong {
