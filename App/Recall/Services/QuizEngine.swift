@@ -58,11 +58,9 @@ struct QuizEngine {
         let questionMap = Dictionary(uniqueKeysWithValues: questions.map { ($0.id, $0) })
 
         return grouped.compactMap { questionId, attempts in
-            guard attempts.count >= 2,
-                  let question = questionMap[questionId] else { return nil }
+            guard let question = questionMap[questionId] else { return nil }
             let wrong = attempts.filter { !$0.isCorrect }.count
-            let rate = Double(wrong) / Double(attempts.count)
-            guard rate >= 0.5 else { return nil }
+            guard wrong > 0 else { return nil }
             return FrequentlyWrong(question: question, wrongCount: wrong, totalCount: attempts.count)
         }
         .sorted { $0.errorRate > $1.errorRate }

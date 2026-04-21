@@ -28,7 +28,7 @@ struct TopicDetailView: View {
 
                 // Stats header
                 HStack(spacing: Theme.Spacing.lg) {
-                    if let progress = topic.progress, progress.totalAnswered > 0 {
+                    if let progress = topic.progress, progress.uniqueAnsweredCount > 0 {
                         ProgressRing(
                             progress: progress.accuracy,
                             lineWidth: 6,
@@ -37,7 +37,7 @@ struct TopicDetailView: View {
                         )
 
                         VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
-                            StatRow(label: "Answered", value: "\(progress.totalAnswered)")
+                            StatRow(label: "Answered", value: "\(progress.uniqueAnsweredCount)")
                             StatRow(label: "Mastered", value: "\(progress.masteredCount)")
                             StatRow(label: "Best streak", value: "\(progress.bestStreak)")
                         }

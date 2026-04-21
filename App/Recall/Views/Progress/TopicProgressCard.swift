@@ -14,7 +14,7 @@ struct TopicProgressCard: View {
                 Spacer()
             }
 
-            if let progress = topic.progress, progress.totalAnswered > 0 {
+            if let progress = topic.progress, progress.uniqueAnsweredCount > 0 {
                 HStack(spacing: Theme.Spacing.lg) {
                     ProgressRing(
                         progress: progress.accuracy,
@@ -24,7 +24,7 @@ struct TopicProgressCard: View {
                     )
 
                     VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
-                        ProgressStat(label: "Answered", value: "\(progress.totalAnswered) / \(topic.questions.count)")
+                        ProgressStat(label: "Answered", value: "\(progress.uniqueAnsweredCount) / \(topic.questions.count)")
                         ProgressStat(label: "Mastered", value: "\(progress.masteredCount)")
                         ProgressStat(label: "Current streak", value: "\(progress.currentStreak)")
                     }

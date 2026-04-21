@@ -51,7 +51,7 @@ struct QuestionCardView: View {
                         }
                         .padding(Theme.Spacing.md)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(Theme.Colors.accent.opacity(0.08))
+                        .background(Theme.Colors.accent.opacity(0.18))
                         .clipShape(RoundedRectangle(cornerRadius: Theme.Corner.md))
                     }
 

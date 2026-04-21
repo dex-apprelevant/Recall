@@ -10,10 +10,10 @@ struct AnswerButton: View {
 
     private var backgroundColor: Color {
         guard showFeedback else {
-            return isSelected ? Theme.Colors.accent.opacity(0.15) : Theme.Colors.cardBackground
+            return isSelected ? Theme.Colors.accent.opacity(0.28) : Theme.Colors.cardBackground
         }
-        if isCorrect { return Theme.Colors.correct.opacity(0.15) }
-        if isSelected { return Theme.Colors.incorrect.opacity(0.15) }
+        if isCorrect { return Theme.Colors.correct.opacity(0.28) }
+        if isSelected { return Theme.Colors.incorrect.opacity(0.28) }
         return Theme.Colors.cardBackground
     }
 
@@ -67,9 +67,9 @@ struct AnswerButton: View {
     }
 
     private var feedbackLetterBackground: Color {
-        if showFeedback && isCorrect { return Theme.Colors.correct.opacity(0.2) }
-        if showFeedback && isSelected { return Theme.Colors.incorrect.opacity(0.2) }
-        if isSelected { return Theme.Colors.accent.opacity(0.2) }
+        if showFeedback && isCorrect { return Theme.Colors.correct.opacity(0.35) }
+        if showFeedback && isSelected { return Theme.Colors.incorrect.opacity(0.35) }
+        if isSelected { return Theme.Colors.accent.opacity(0.35) }
         return Theme.Colors.cardElevated
     }
 

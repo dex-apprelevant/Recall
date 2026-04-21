@@ -16,8 +16,8 @@ struct TopicCard: View {
                 Text(topic.name)
                     .font(.headline)
                     .foregroundStyle(Theme.Colors.textPrimary)
-                if let progress = topic.progress, progress.totalAnswered > 0 {
-                    Text("\(Int(progress.accuracy * 100))% accuracy - \(progress.totalAnswered) answered")
+                if let progress = topic.progress, progress.uniqueAnsweredCount > 0 {
+                    Text("\(Int(progress.accuracy * 100))% accuracy - \(progress.uniqueAnsweredCount) answered")
                         .font(Theme.Typography.caption)
                         .foregroundStyle(Theme.Colors.textSecondary)
                 } else {

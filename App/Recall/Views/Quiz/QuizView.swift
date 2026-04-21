@@ -51,6 +51,7 @@ struct QuizView: View {
                     }
                     .labelStyle(.titleAndIcon)
                     .font(Theme.Typography.caption)
+                    .padding(.horizontal, Theme.Spacing.sm)
                 }
             }
         }

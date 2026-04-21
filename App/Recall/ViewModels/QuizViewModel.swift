@@ -72,7 +72,6 @@ final class QuizViewModel {
         attempt.correctCount = correctCount
 
         if let progress = topic.progress {
-            progress.totalAnswered += questions.count
             progress.totalCorrect += correctCount
             progress.lastStudiedAt = Date()
 
@@ -88,6 +87,7 @@ final class QuizViewModel {
             progress.masteredCount = mastered.count
         }
 
+        ProgressSyncService.sync(topic: topic, modelContext: modelContext)
         try? modelContext.save()
     }
 }

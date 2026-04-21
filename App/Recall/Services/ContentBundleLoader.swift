@@ -28,7 +28,7 @@ struct TopicBundle: Codable {
 struct ContentBundleLoader {
     static func loadIfNeeded(modelContext: ModelContext) {
         let descriptor = FetchDescriptor<Topic>(predicate: #Predicate { $0.bundleKey == "life-in-the-uk" })
-        guard (try? modelContext.fetchCount(descriptor)) == 0 else { return }
+        guard case .some(0) = try? modelContext.fetchCount(descriptor) else { return }
 
         guard let url = Bundle.main.url(forResource: "life-in-the-uk", withExtension: "json"),
               let data = try? Data(contentsOf: url),

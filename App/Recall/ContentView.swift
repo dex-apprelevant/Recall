@@ -15,6 +15,7 @@ struct ContentView: View {
         .tint(Theme.Colors.accent)
         .onAppear {
             ContentBundleLoader.loadIfNeeded(modelContext: modelContext)
+            ProgressSyncService.syncAll(modelContext: modelContext)
         }
     }
 }
